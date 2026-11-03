@@ -1,6 +1,358 @@
 {
-  "updated_at": "2026-11-01T12:51:45.299202+00:00",
+  "updated_at": "2026-11-03T13:49:47.550665+00:00",
   "items": [
+    {
+      "source": "threatfox",
+      "id": "threatfox-2013009",
+      "ioc": "https://z.aldoku77.org/m4/",
+      "ioc_type": "url",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:45:48 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Vidar bilgi hırsızlığı zararlısı ile ilişkili bir zararlı URL'dir. Hassas kullanıcı verilerini çalmak için kullanılır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2013008",
+      "ioc": "trustchecknes.com",
+      "ioc_type": "domain",
+      "malware": "IClickFix",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:45:17 UTC",
+      "tags": [
+        "ClickFix"
+      ],
+      "reference": null,
+      "summary_tr": "ClickFix kampanyalarında kullanılan şüpheli bir alan adıdır. Kimlik avı ve zararlı yazılım dağıtımı için kritik önem taşır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2013007",
+      "ioc": "https://z.aldoku77.org/p/",
+      "ioc_type": "url",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:40:48 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Vidar zararlısının komuta ve kontrol (C2) iletişiminde kullandığı tespit edilen bir URL'dir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2013006",
+      "ioc": "https://z.aldoku77.org/zhr/",
+      "ioc_type": "url",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:35:48 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Vidar bilgi hırsızının veri sızdırma veya indirme faaliyetleri için kullandığı zararlı bir bağlantıdır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2013005",
+      "ioc": "238c712daa9780107c590a4b3b73f3e64264c2154dcff794e6a0cb27f2061867",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:32:04 UTC",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "forge",
+        "Foxveil",
+        "macOS"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/1dffdfbda8c09dd397b1d65ef019202c1dd12c1b172a6f90e1f45918f3a9a4b7/",
+      "summary_tr": "macOS sistemlerini hedef alan AMOS bilgi hırsızlığı zararlısına ait SHA-256 hash değeridir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2013004",
+      "ioc": "02fce1003e998f4311d03c223a62e0c821cc3e6fa2d769c02e7573d91692628c",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:31:02 UTC",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "macOS",
+        "willow"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/85733cc2d4fc2697579777f402c154603fd6576921698ed601bd636420329fe4/",
+      "summary_tr": "macOS platformunu hedefleyen AMOS zararlısının tespiti için kullanılan dosya hash değeridir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2013003",
+      "ioc": "https://z.aldoku77.org/bns/",
+      "ioc_type": "url",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:30:48 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Vidar zararlısı alt yapılarıyla bağlantılı olan ve kimlik bilgilerini hedef alan zararlı bir URL'dir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2013002",
+      "ioc": "226049d9e0f2919e9dd9f26f71a2761edb9a00a939d798274f59173b9745e926",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:30:00 UTC",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "macOS",
+        "quill"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/fbb6171ee8310129b57960d68b3478d4a803b1f0b6152d36a30763a49a0d85fa/",
+      "summary_tr": "macOS kullanıcılarının hassas verilerini çalmak amacıyla tasarlanmış AMOS zararlısının dosya hash değeridir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2013000",
+      "ioc": "https://z.aldoku77.org/zd/",
+      "ioc_type": "url",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:25:48 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Vidar zararlısının faaliyetlerinde aktif olarak kullanılan zararlı bir web adresidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2012999",
+      "ioc": "07b1601f26b23d6e3700d8021cf238a213576769b336cb05a16e764bf1dd867c",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:25:06 UTC",
+      "tags": [
+        "Amos",
+        "boost",
+        "ClickFix",
+        "Foxveil",
+        "macOS"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/08a5355940f391f82b95b87e76fabe60bb10ba4ca8627748917becfcd457a404/",
+      "summary_tr": "macOS ortamlarında bilgi hırsızlığı yapmak üzere derlenmiş AMOS zararlısına ait hash değeridir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2012998",
+      "ioc": "f9bf4df68e1a4127a8403e9caf760ebd99001014e1c785c3f579e6a984174f4e",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:24:03 UTC",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "macOS",
+        "stratos"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/9f633733db4d5c8d085beb28c3ec145a7e0d0af6ea29f1092d410e3bbe833ac1/",
+      "summary_tr": "macOS sistemleri tehlikeye atan AMOS zararlısının tespiti için kritik önem taşıyan bir dosyadır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2012997",
+      "ioc": "ec25e3696c7b7fb125d21228e1e343e2c07af1b198705e86b44c1eb90737f7a0",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:23:00 UTC",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "grove",
+        "macOS"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/48b170f32c51d94fa7d9d2040b753500e8e3e23c934e3b900cad733b33687bc0/",
+      "summary_tr": "macOS cihazları hedef alan AMOS bilgi hırsızlığı yazılımının zararlı dosya hash değeridir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2012996",
+      "ioc": "4521900eacb3d0abadf0019a5d302a22389b0018c0e3cd0fc540a8f25d0cc372",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:21:58 UTC",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "frame97",
+        "macOS"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/c809ce0c610166d7cc7f0c7e91f0e7ce3a89b34c511db649e885e1547e0a21fc/",
+      "summary_tr": "macOS kullanıcılarının verilerini hedefleyen AMOS zararlısına ait bir dosya tanımlayıcısıdır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2012995",
+      "ioc": "6e86f8db74fcd187c1656478df791e5365497821c29d2341de8f84a6ddce23c5",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:20:55 UTC",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "frame",
+        "macOS"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/910e33613d9ed72442909f57564d8aba029b77422b1c3138deadb8732d882d4a/",
+      "summary_tr": "macOS platformunda çalışan AMOS bilgi hırsızlığı zararlısının tespit hash değeridir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2012994",
+      "ioc": "96.62.250.235:443",
+      "ioc_type": "ip:port",
+      "malware": "Jackskid",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:20:51 UTC",
+      "tags": [
+        "botnet",
+        "DDoS",
+        "Jackskid",
+        "Mirai",
+        "rctea"
+      ],
+      "reference": "https://github.com/deepfield/public-research/tree/main/jackskid",
+      "summary_tr": "DDoS saldırıları ve botnet faaliyetleri için kullanılan Jackskid/Mirai varyantına ait zararlı IP ve port adresidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2012993",
+      "ioc": "https://z.aldoku77.org/w/",
+      "ioc_type": "url",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:20:48 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Vidar bilgi hırsızlığı zararlısının iletişim kurduğu tespit edilen zararlı bir URL'dir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2012992",
+      "ioc": "8358a41b522e43fc2f6d2684c78d1988b13ea68826e0ae33b12148e9fb3e27ab",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:19:52 UTC",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "macOS",
+        "nova"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/bd4fb920575b7fa5f2b856cc49af0e6f55f0062dc67bb378aa4cb36760118c3e/",
+      "summary_tr": "macOS sistemlerinde kimlik bilgisi ve veri hırsızlığı yapan AMOS zararlısının dosya hash değeridir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2012991",
+      "ioc": "7ec20fc0d4504e635b17bb66741ac7c0a9e6d214089e33b5562c651fcdd310e9",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:18:49 UTC",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "macOS",
+        "nuyar"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/46bcabf552548de2f2fb4f4c3781d10aa2cd8e3699be5b5616a6c4df1039f981/",
+      "summary_tr": "macOS platformunu hedef alan AMOS zararlısının tespiti için kullanılan imza değeridir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2012986",
+      "ioc": "f4319fce6be0dc3af12a8fce39b1917750404425eb77ca4bc4dd2f407353ecc1",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:17:47 UTC",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "haven",
+        "macOS"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/ae6a965e363eb206757d4b00741e2b7c0937f1efbb256df9007177421ded6962/",
+      "summary_tr": "macOS kullanıcılarını hedefleyen AMOS bilgi hırsızlığı yazılımına ait SHA-256 hash değeridir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2012983",
+      "ioc": "7ed5b7c35bf157b3eee0bb64fea221b93231162d7cb228df3485f60b6774e714",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "confidence": 100,
+      "first_seen": "2026-11-03 13:16:44 UTC",
+      "tags": [
+        "Amos",
+        "chant",
+        "ClickFix",
+        "Foxveil",
+        "macOS"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/937e0b01afe0b72a92d8b5cd0284f057240e833d783f5efb1385f9f5a600c320/",
+      "summary_tr": "macOS sistemlerinde zararlı faaliyetler yürüten AMOS bilgi hırsızının dosya hash değeridir.",
+      "severity": "high"
+    },
     {
       "source": "threatfox",
       "id": "threatfox-2008278",
@@ -2910,333 +3262,6 @@
       ],
       "reference": "https://www.virustotal.com/gui/file/9b16036e4a700f0a56aa83df448a53536a1d59a34245b49ed8cb64607f7f478e",
       "summary_tr": "AMOS bilgi hırsızı zararlısına ait bir dosyanın hash değeridir. macOS cihazlarda veri hırsızlığı yapar.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967452",
-      "ioc": "https://iq.7dewaslot.org/uz/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-15 11:00:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar bilgi hirsizi zararlisina ait bir C2 (komuta ve kontrol) URL adresidir. Hassas verilerin sizdirilmasinda kullanilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967451",
-      "ioc": "https://iq.7dewaslot.org/uz",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-15 11:00:20 UTC",
-      "tags": [
-        "c2",
-        "c7a50169dbc6d842a7e7d349513f88f1",
-        "Loader",
-        "stealer",
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar stealer ve loader kampanyalariyla iliskili zararli bir C2 URL'sidir. Sistem guvenligi icin kritik tehdit olusturur.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967450",
-      "ioc": "https://iq.7dewaslot.org/gy",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-15 10:58:21 UTC",
-      "tags": [
-        "1718e0679220166cf123fbe6e40c635c",
-        "c2",
-        "Loader",
-        "stealer",
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar zararlisinin veri iletmek ve komuta almak icin kullandigi bir C2 baglanti noktasidir. Bulasmis sistemlerden bilgi calinmasini saglar.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967449",
-      "ioc": "https://iq.7dewaslot.org/mr",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-15 10:56:35 UTC",
-      "tags": [
-        "ab0a59f4970a96fd6e8daa4f6f8e22cd",
-        "c2",
-        "Loader",
-        "stealer",
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar bilgi hirsizi yaziliminin operasyonlari icin kullandigi zararli bir URL adresidir. Kurumlar icin yuksek risk tasir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967448",
-      "ioc": "https://iq.7dewaslot.org/f58/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-15 10:55:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar zararlisinin ag aktivitesi gosterdigi tespit edilen bir C2 uc noktasidir. Veri sizintisi riskine yol acar.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967447",
-      "ioc": "43.143.34.190:12345",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-15 10:55:15 UTC",
-      "tags": [
-        "c2",
-        "Vshell"
-      ],
-      "reference": "",
-      "summary_tr": "VShell zararlisina ait bir komuta ve kontrol (C2) IP ve port adresidir. Uzaktan erisim ve kontrol amacli kullanilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967446",
-      "ioc": "60.204.171.31:8136",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-15 10:55:15 UTC",
-      "tags": [
-        "c2",
-        "Vshell"
-      ],
-      "reference": "",
-      "summary_tr": "VShell araclariyla iliskili zararli bir C2 sunucu adresidir. Ag guvenligi ihlallerine neden olabilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967445",
-      "ioc": "113.249.105.221:10080",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-15 10:55:15 UTC",
-      "tags": [
-        "c2",
-        "Vshell"
-      ],
-      "reference": "",
-      "summary_tr": "VShell zararlisinin ag uzerinden iletisim kurdugu tespit edilen bir IP ve port hedefidir. Yetkisiz erisim riski barindirir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967444",
-      "ioc": "175.178.81.236:8084",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-15 10:55:15 UTC",
-      "tags": [
-        "c2",
-        "Vshell"
-      ],
-      "reference": "",
-      "summary_tr": "VShell C2 altyapisinin bir parcasi olan zararli bir ag baglantisidir. Saldirganlarin agda kalicilik saglamasina yardimci olur.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967443",
-      "ioc": "47.84.20.77:80",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-15 10:55:15 UTC",
-      "tags": [
-        "c2",
-        "Vshell"
-      ],
-      "reference": "",
-      "summary_tr": "VShell zararlisi tarafindan kullanilan bir komuta ve kontrol sunucusu IP adresidir. Slayt veya erisim saldirilarinda aktif rol oynayabilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967442",
-      "ioc": "49.232.90.5:1443",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-15 10:55:15 UTC",
-      "tags": [
-        "c2",
-        "Vshell"
-      ],
-      "reference": "",
-      "summary_tr": "VShell operasyonlariyla baglantili olan bir C2 erisim noktasidir. Sistemlere yetkisiz sizma girisimlerinde kullanilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967441",
-      "ioc": "124.221.216.186:8086",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-15 10:55:14 UTC",
-      "tags": [
-        "c2",
-        "Vshell"
-      ],
-      "reference": "",
-      "summary_tr": "VShell zararlisinin komuta merkezine baglandigi ag adreslerinden biridir. Kritik altyapilar icin tehlike arz eder.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967440",
-      "ioc": "154.36.183.100:15082",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-15 10:55:14 UTC",
-      "tags": [
-        "c2",
-        "Vshell"
-      ],
-      "reference": "",
-      "summary_tr": "VShell C2 trafiginin tespit edildigi zararli bir IP ve port kombinasyonudur. Ag izleme sistemlerinde engellenmelidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967439",
-      "ioc": "134.122.154.247:58084",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-15 10:55:14 UTC",
-      "tags": [
-        "c2",
-        "Vshell"
-      ],
-      "reference": "",
-      "summary_tr": "VShell zararlisinin dis aglarla iletisim kurmak icin kullandigi bir sunucu adresidir. Guvenlik duvarinda engellenmelidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967438",
-      "ioc": "2.59.132.142:443",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-15 10:55:14 UTC",
-      "tags": [
-        "c2",
-        "Vshell"
-      ],
-      "reference": "",
-      "summary_tr": "VShell operasyonlarinda kullanilan guvenli port uzerinden hizmet veren bir C2 IP adresidir. Zararli faaliyetler icinote tasir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967437",
-      "ioc": "2.59.132.142:5522",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-15 10:55:14 UTC",
-      "tags": [
-        "c2",
-        "Vshell"
-      ],
-      "reference": "",
-      "summary_tr": "VShell zararlisinin komuta ve kontrol haberlesmesini gerceklestirdigi bir diger port adresidir. Yuksek riskli IOC sinifindadir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967436",
-      "ioc": "2.59.132.142:5533",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-15 10:55:14 UTC",
-      "tags": [
-        "c2",
-        "Vshell"
-      ],
-      "reference": "",
-      "summary_tr": "VShell saldirilarinda aktif olarak kullanilan C2 altyapi unsurlarindan biridir. Yetkisiz erisim girisimlerine karsi izlenmelidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967435",
-      "ioc": "198.44.32.14:60010",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-15 10:55:14 UTC",
-      "tags": [
-        "c2",
-        "Vshell"
-      ],
-      "reference": "",
-      "summary_tr": "VShell zararlisinin komuta merkezine baglanti kurdugu tespit edilen bir IP:port adresidir. Tehdit avciligi calismalarinda dikkate alinmalidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967434",
-      "ioc": "104.194.88.154:39001",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-15 10:55:14 UTC",
-      "tags": [
-        "c2",
-        "Vshell"
-      ],
-      "reference": "",
-      "summary_tr": "VShell C2 aginin parcasi olan ve zararli trafige ev sahipligi yapan bir IP adresidir. Kurumsal aglar icin tehlikelidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1967433",
-      "ioc": "63.141.229.228:8086",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-15 10:55:14 UTC",
-      "tags": [
-        "c2",
-        "Vshell"
-      ],
-      "reference": "",
-      "summary_tr": "VShell zararlisinin komuta ve kontrol faaliyeti yurutmek amaciyla kullandigi bir baglanti adresidir. Acil engelleme gerektirir.",
       "severity": "high"
     }
   ]
