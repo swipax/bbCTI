@@ -1,6 +1,324 @@
 {
-  "updated_at": "2026-12-04T06:39:26.801117+00:00",
+  "updated_at": "2026-12-05T15:20:51.252109+00:00",
   "items": [
+    {
+      "source": "threatfox",
+      "id": "threatfox-2075037",
+      "ioc": "arshsazann.com",
+      "ioc_type": "domain",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-05 15:18:48 UTC",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "reference": null,
+      "summary_tr": "StrelaStealer zararlısı ile ilişkili bir komuta-kontrol (C2) alan adıdır. Hassas bilgilerin ve e-posta kimlik bilgilerinin çalınmasında kullanılır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2075036",
+      "ioc": "fdnymuseumshop.org",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-05 15:12:09 UTC",
+      "tags": [
+        "5December2026",
+        "ClearFake",
+        "Commandline",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "ClearFake kampanyası tarafından kullanılan zararlı bir alan adıdır. macOS ve diğer platformlarda kullanıcıları kandırarak zararlı yazılım indirmelerini tetikler.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2075035",
+      "ioc": "arikelman-org.phillipbarron.com",
+      "ioc_type": "domain",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-05 15:09:10 UTC",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "reference": null,
+      "summary_tr": "StrelaStealer zararlısının iletişim kurduğu tespit edilen bir alan adıdır. Kurumsal ağlar için veri sızıntısı riski taşır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2075034",
+      "ioc": "zw.baraka4drtp.org",
+      "ioc_type": "domain",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-12-05 15:05:34 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Vidar bilgi hırsızı zararlısının C2 altyapısına ait bir alan adıdır. Sistemdeki hassas verileri toplayarak saldırgana iletir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2074995",
+      "ioc": "30a161c49bdb2e5d080f6101db9729ecfa196b7a989b2b02567434200d50c43d",
+      "ioc_type": "sha256_hash",
+      "malware": "VShell",
+      "confidence": 100,
+      "first_seen": "2026-12-05 15:02:26 UTC",
+      "tags": [
+        "exe",
+        "pe",
+        "Vshell"
+      ],
+      "reference": null,
+      "summary_tr": "VShell arka kapı yazılımına ait zararlı bir çalıştırılabilir dosya hash değeridir. Sistemde yetkisiz uzaktan erişim sağlamak amacıyla kullanılır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2074994",
+      "ioc": "75fe5bfaaa2df9b0b591e3113dbac15009f7e674a9a1c4d0aae069b3afe20ab6",
+      "ioc_type": "sha256_hash",
+      "malware": "VShell",
+      "confidence": 100,
+      "first_seen": "2026-12-05 15:02:25 UTC",
+      "tags": [
+        "China",
+        "exe",
+        "pe",
+        "Vshell"
+      ],
+      "reference": null,
+      "summary_tr": "VShell zararlısının tespit edilen bir başka PE formatındaki dosya hash değeridir. Kritik altyapılara yönelik sızma faaliyetlerinde rol oynar.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2074993",
+      "ioc": "a0be289423764889d8b86698f3c2e1f1ed5e441bf9823261cec74b1af05876e5",
+      "ioc_type": "sha256_hash",
+      "malware": "VShell",
+      "confidence": 100,
+      "first_seen": "2026-12-05 15:02:24 UTC",
+      "tags": [
+        "exe",
+        "HongKong",
+        "pe",
+        "Vshell"
+      ],
+      "reference": null,
+      "summary_tr": "Hong Kong kaynaklı hedefli saldırılarda kullanıldığı bilinen VShell zararlısına ait dosya hash değeridir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2074992",
+      "ioc": "14dadccdb2bb7adef73931282618d060806271a943c48fa3f4cd23f816bf301e",
+      "ioc_type": "sha256_hash",
+      "malware": "VShell",
+      "confidence": 100,
+      "first_seen": "2026-12-05 15:02:23 UTC",
+      "tags": [
+        "exe",
+        "pe",
+        "Vshell"
+      ],
+      "reference": null,
+      "summary_tr": "VShell zararlı yazılım ailesine mensup bir yürütülebilir dosyanın SHA256 hash değeridir. Uzaktan komut çalıştırma kabiliyeti sunar.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2074990",
+      "ioc": "ghuha369.dp-iccho.com",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-05 14:59:03 UTC",
+      "tags": [
+        "ClearFake",
+        "mac-0xdcf2",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "ClearFake zararlı kampanyasının macOS kullanıcılarını hedef almak için kullandığı alt alan adıdır.",
+      "severity": "medium"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2074989",
+      "ioc": "dp-iccho.com",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-05 14:56:32 UTC",
+      "tags": [
+        "5December2026",
+        "ClearFake",
+        "Commandline",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "ClearFake dağıtım altyapısının ana alan adıdır. Genellikle sahte güncelleme ve script enjeksiyonları ile yayılır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2074988",
+      "ioc": "apple1.site.transip.me",
+      "ioc_type": "domain",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-05 14:50:56 UTC",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "reference": null,
+      "summary_tr": "StrelaStealer zararlısı ile iletişim kurduğu belirlenen dinamik DNS tabanlı bir alan adıdır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2074985",
+      "ioc": "anli-creation.com",
+      "ioc_type": "domain",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-05 14:33:26 UTC",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "reference": null,
+      "summary_tr": "StrelaStealer operasyonlarında kullanılan ve kimlik bilgisi hırsorsılığı faaliyetlerine katılan bir alan adıdır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2074982",
+      "ioc": "anggakrishna.com",
+      "ioc_type": "domain",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-05 14:27:59 UTC",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "reference": null,
+      "summary_tr": "StrelaStealer zararlısının veri iletimi için kullandığı tespit edilen zararlı alan adıdır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2074976",
+      "ioc": "foenfispopka197.live",
+      "ioc_type": "domain",
+      "malware": "SalatStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-05 14:26:57 UTC",
+      "tags": [
+        "SalatStealer"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/8a9d365ee0e7b1dc21f0955997e882a3f04b73da5c418a83fd1a8a33b08d4c93/",
+      "summary_tr": "SalatStealer bilgi hırsızı zararlısının altyapısına ait alan adıdır. Tarayıcı verilerini ve şifreleri hedef alır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2074977",
+      "ioc": "foenfispopka198.live",
+      "ioc_type": "domain",
+      "malware": "SalatStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-05 14:26:57 UTC",
+      "tags": [
+        "SalatStealer"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/8a9d365ee0e7b1dc21f0955997e882a3f04b73da5c418a83fd1a8a33b08d4c93/",
+      "summary_tr": "SalatStealer zararlısının C2 haberleşmesi için kullandığı benzer yapidaki alan adlarından biridir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2074978",
+      "ioc": "foenfispopka199.live",
+      "ioc_type": "domain",
+      "malware": "SalatStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-05 14:26:57 UTC",
+      "tags": [
+        "SalatStealer"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/8a9d365ee0e7b1dc21f0955997e882a3f04b73da5c418a83fd1a8a33b08d4c93/",
+      "summary_tr": "SalatStealer kampanyasına dahil olan ve zararlı aktivite gösteren alan adıdır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2074979",
+      "ioc": "foenfispopka19.live",
+      "ioc_type": "domain",
+      "malware": "SalatStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-05 14:26:57 UTC",
+      "tags": [
+        "SalatStealer"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/8a9d365ee0e7b1dc21f0955997e882a3f04b73da5c418a83fd1a8a33b08d4c93/",
+      "summary_tr": "SalatStealer zararlısının operasyonel süreklilik için kullandığı alan adı listesinde yer almaktadır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2074980",
+      "ioc": "foenfispopka1.live",
+      "ioc_type": "domain",
+      "malware": "SalatStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-05 14:26:57 UTC",
+      "tags": [
+        "SalatStealer"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/8a9d365ee0e7b1dc21f0955997e882a3f04b73da5c418a83fd1a8a33b08d4c93/",
+      "summary_tr": "SalatStealer bilgi hırsızı yazılımının komuta kontrol sunucularından biridir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2074933",
+      "ioc": "foenfispopka158.live",
+      "ioc_type": "domain",
+      "malware": "SalatStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-05 14:26:56 UTC",
+      "tags": [
+        "SalatStealer"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/8a9d365ee0e7b1dc21f0955997e882a3f04b73da5c418a83fd1a8a33b08d4c93/",
+      "summary_tr": "SalatStealer zararlısı tarafından kullanılan ve hassas verileri sızdırmayı amaçlayan alan adıdır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2074934",
+      "ioc": "foenfispopka159.live",
+      "ioc_type": "domain",
+      "malware": "SalatStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-05 14:26:56 UTC",
+      "tags": [
+        "SalatStealer"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/8a9d365ee0e7b1dc21f0955997e882a3f04b73da5c418a83fd1a8a33b08d4c93/",
+      "summary_tr": "SalatStealer kampanyasına ait, zararlı yazılım indirme ve veri exfiltration süreçlerinde kullanılan alan adıdır.",
+      "severity": "high"
+    },
     {
       "source": "threatfox",
       "id": "threatfox-2070989",
@@ -2988,336 +3306,6 @@
       ],
       "reference": null,
       "summary_tr": "AsyncRAT zararlısının iletişim kurduğu tespit edilen alan adıdır. Kurumsal ağlar için yüksek risk arz eder.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984976",
-      "ioc": "wishline.xyz",
-      "ioc_type": "domain",
-      "malware": "Unknown Loader",
-      "confidence": 100,
-      "first_seen": "2026-10-25 10:46:52 UTC",
-      "tags": [
-        "OffLoader"
-      ],
-      "reference": "",
-      "summary_tr": "Unknown Loader zararlısı ile ilişkili olan bu şüpheli alan adı, sistemlere ek zararlı yazılımlar indirmek için kullanılmaktadır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984974",
-      "ioc": "leceramicheotranto.it",
-      "ioc_type": "domain",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "first_seen": "2026-10-25 10:34:45 UTC",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "reference": null,
-      "summary_tr": "StrelaStealer bilgi hırsızı zararlısının iletişim kurduğu bu alan adı, hassas verilerin sızdırılması açısından risk taşımaktadır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984971",
-      "ioc": "https://fastly.jsdelivr.net/gh/608-b8d3-712fc1654e/2368-45ea-b165-51af95b6d744/80ee-a90292743e36",
-      "ioc_type": "url",
-      "malware": "ClearFake",
-      "confidence": 100,
-      "first_seen": "2026-10-25 10:10:50 UTC",
-      "tags": [
-        "ClearFake"
-      ],
-      "reference": null,
-      "summary_tr": "ClearFake kampanyası kapsamında sahte güncellemeler dağıtmak için kullanılan zararlı bir URL adresidir.",
-      "severity": "medium"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984970",
-      "ioc": "https://m.amo98.org/h/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-25 10:10:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar bilgi hırsızı zararlısının komuta ve kontrol merkezi olarak kullandığı tespit edilen bir URL'dir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984969",
-      "ioc": "8.218.8.170:443",
-      "ioc_type": "ip:port",
-      "malware": "ValleyRAT",
-      "confidence": 100,
-      "first_seen": "2026-10-25 10:10:09 UTC",
-      "tags": [
-        "RAT",
-        "ValleyRAT"
-      ],
-      "reference": null,
-      "summary_tr": "ValleyRAT uzaktan erişim trojanının (RAT) ağ iletişiminde kullandığı zararlı bir IP ve port adresidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984967",
-      "ioc": "13.202.120.94:8080",
-      "ioc_type": "ip:port",
-      "malware": "AdaptixC2",
-      "confidence": 100,
-      "first_seen": "2026-10-25 10:05:06 UTC",
-      "tags": [
-        "Adaptix"
-      ],
-      "reference": null,
-      "summary_tr": "AdaptixC2 komuta ve kontrol altyapısına ait bu IP adresi, yetkisiz uzaktan erişim faaliyetlerinde kullanılmaktadır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984968",
-      "ioc": "198.46.131.230:8085",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-25 10:05:06 UTC",
-      "tags": [
-        "Vshell"
-      ],
-      "reference": null,
-      "summary_tr": "VShell zararlısının iletişim kurduğu bu IP adresi, ağ güvenliği için tehlike arz eden aktif bir C2 noktasıdır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984966",
-      "ioc": "47.104.30.212:10000",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-25 10:05:05 UTC",
-      "tags": [
-        "Vshell"
-      ],
-      "reference": null,
-      "summary_tr": "VShell zararlısı tarafından kullanılan bu IP ve port, yetkisiz komuta ve kontrol trafiği barındırmaktadır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984965",
-      "ioc": "130.94.30.70:8443",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-25 10:05:03 UTC",
-      "tags": [
-        "Vshell"
-      ],
-      "reference": null,
-      "summary_tr": "VShell altyapısına bağlı olan bu zararlı IP adresi, siber saldırganların hedef sistemleri yönetmesini sağlar.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984937",
-      "ioc": "liverupdate.org",
-      "ioc_type": "domain",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "first_seen": "2026-10-25 09:54:41 UTC",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "reference": null,
-      "summary_tr": "StrelaStealer zararlısının veri hırsızlığı faaliyetleri için kullandığı şüpheli bir alan adıdır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984936",
-      "ioc": "t-trustrest.com",
-      "ioc_type": "domain",
-      "malware": "IClickFix",
-      "confidence": 100,
-      "first_seen": "2026-10-25 09:54:12 UTC",
-      "tags": [
-        "ClickFix",
-        "landing"
-      ],
-      "reference": "",
-      "summary_tr": "IClickFix sosyal mühendislik kampanyasında kullanıcıları kandırmak için kullanılan zararlı bir alan adıdır.",
-      "severity": "medium"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984906",
-      "ioc": "rocksaltlight.tinyzoo.com",
-      "ioc_type": "domain",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "first_seen": "2026-10-25 09:42:54 UTC",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "reference": null,
-      "summary_tr": "StrelaStealer zararlısı ile ilişkili olan bu alan adı, hassas e-posta ve kimlik bilgilerini hedeflemektedir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984905",
-      "ioc": "9fb96ddaf0c6f6ff3c038084f7e0ec5c315f3aa09a3454bdc6a2552a4fa575cd",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-10-25 09:41:32 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "macOS",
-        "quill"
-      ],
-      "reference": "https://www.virustotal.com/gui/file/9fb96ddaf0c6f6ff3c038084f7e0ec5c315f3aa09a3454bdc6a2552a4fa575cd",
-      "summary_tr": "macOS işletim sistemlerini hedefleyen AMOS bilgi hırsızı zararlısına ait şüpheli bir dosya hash değeridir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984904",
-      "ioc": "15d9db3a659d372cd20466a98608012d6b9012b2fb7c479aaf023b1532819f92",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-10-25 09:38:19 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "forge",
-        "Foxveil",
-        "macOS"
-      ],
-      "reference": "https://www.virustotal.com/gui/file/15d9db3a659d372cd20466a98608012d6b9012b2fb7c479aaf023b1532819f92",
-      "summary_tr": "macOS platformunda hassas verileri çalmak için tasarlanmış AMOS stealer zararlısının SHA256 imzisidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984835",
-      "ioc": "9422b15ba2dfedefb7ab7d98b9cf79d48992d159c965a9b7a1b4c72d18915ffb",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-10-25 09:34:54 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "frame97",
-        "macOS"
-      ],
-      "reference": "https://www.virustotal.com/gui/file/9422b15ba2dfedefb7ab7d98b9cf79d48992d159c965a9b7a1b4c72d18915ffb",
-      "summary_tr": "AMOS bilgi hırsızı zararlısının macOS sistemlerde çalışan varyantına ait tespit edilen bir dosya hash değeridir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984825",
-      "ioc": "9d3706768c1aba1f22fdfe982cdf1267eaada0582b92f41e4c74886ebe25c9be",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-10-25 09:31:47 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "macOS",
-        "willow"
-      ],
-      "reference": "https://www.virustotal.com/gui/file/9d3706768c1aba1f22fdfe982cdf1267eaada0582b92f41e4c74886ebe25c9be",
-      "summary_tr": "macOS kullanıcılarının verilerini hedef alan AMOS zararlısının zararlı dosya imzisidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984786",
-      "ioc": "7269472b46aef09db4984eb45d2f7d7d771ce9fe1fe5cdd23fd6dd60f1af70bd",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-10-25 09:27:34 UTC",
-      "tags": [
-        "Amos",
-        "boost",
-        "ClickFix",
-        "Foxveil",
-        "macOS"
-      ],
-      "reference": "https://www.virustotal.com/gui/file/7269472b46aef09db4984eb45d2f7d7d771ce9fe1fe5cdd23fd6dd60f1af70bd",
-      "summary_tr": "AMOS stealer zararlısının macOS ortamlarında kullanılan ve bilgi hırsızlığı yapan bileşenine ait hash değeridir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984589",
-      "ioc": "74445d8f9f8d9fcea2379bc0ab1812323795abea652fb537369e82adf869618d",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-10-25 09:24:22 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "macOS",
-        "stratos"
-      ],
-      "reference": "https://www.virustotal.com/gui/file/74445d8f9f8d9fcea2379bc0ab1812323795abea652fb537369e82adf869618d",
-      "summary_tr": "macOS kullanıcılarını hedefleyen AMOS bilgi hırsızı zararlısına ait zararlı dosya hash kaydıdır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984588",
-      "ioc": "ca1fb8bd463c357236540e1bf0ab793822c2159103b35aedcb87d7e1e50dde0b",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-10-25 09:21:15 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "grove",
-        "macOS"
-      ],
-      "reference": "https://www.virustotal.com/gui/file/ca1fb8bd463c357236540e1bf0ab793822c2159103b35aedcb87d7e1e50dde0b",
-      "summary_tr": "AMOS zararlısının macOS sistemler üzerinde veri toplamak için kullandığı zararlı dosyanın SHA256 değeridir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1984587",
-      "ioc": "leadteam.mpstreets.com",
-      "ioc_type": "domain",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "first_seen": "2026-10-25 09:18:06 UTC",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "reference": null,
-      "summary_tr": "StrelaStealer zararlısının operasyonel altyapısında yer alan ve kimlik bilgilerini çalan alan adıdır.",
       "severity": "high"
     }
   ]
