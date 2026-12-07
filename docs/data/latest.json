@@ -1,6 +1,342 @@
 {
-  "updated_at": "2026-12-05T15:20:51.252109+00:00",
+  "updated_at": "2026-12-07T18:45:39.263825+00:00",
   "items": [
+    {
+      "source": "threatfox",
+      "id": "threatfox-2081216",
+      "ioc": "www.simpletosucceed.com",
+      "ioc_type": "domain",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-07 18:41:34 UTC",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "reference": null,
+      "summary_tr": "StrelaStealer zararlısı ile ilişkili bu alan adı, hassas e-posta ve kimlik bilgilerini çalan kampanyalarda kullanılmaktadır. Kritik kurumsal verilerin sızdırılması açısından yüksek risk taşır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2081110",
+      "ioc": "www.sebastianoscordato.it",
+      "ioc_type": "domain",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-07 18:32:54 UTC",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "reference": null,
+      "summary_tr": "StrelaStealer zararlısının C2 veya dağıtım altyapısının bir parçası olan bu domain, kullanıcı verilerini hedef alır. Kimlik hırsızlığına yol açabileceği için tehlikelidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2081098",
+      "ioc": "www.sanity365.com",
+      "ioc_type": "domain",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-07 18:18:30 UTC",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "reference": null,
+      "summary_tr": "ValleyRAT zararlısına ait bu IP ve port, uzaktan erişim ve kontrol (C2) amaçlı kullanılmaktadır. Sistem ele geçirme riski yüksektir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2081096",
+      "ioc": "www.sandakanbaptist.org.my",
+      "ioc_type": "domain",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-07 18:09:47 UTC",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "reference": null,
+      "summary_tr": "StrelaStealer kampanyalarında kullanılan zararlı bir alan adıdır. Hassas verilerin yetkisiz kişilerin eline geçmesine neden olabilir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2081095",
+      "ioc": "www.samintextile.com",
+      "ioc_type": "domain",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-07 18:06:43 UTC",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "reference": null,
+      "summary_tr": "StrelaStealer zararlısının faaliyetleri için kullandığı tespit edilen bu domain, bilgi hırsızlığı amaçlı ağ trafiği üretir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2081094",
+      "ioc": "uk.bayatogel.org",
+      "ioc_type": "domain",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-12-07 18:05:34 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Popüler bir bilgi hırsızı olan Vidar malware ailesiyle bağlantılıdır. Sistemdeki hassas verileri ve cüzdanları hedef alır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2081093",
+      "ioc": "102.220.163.104:443",
+      "ioc_type": "ip:port",
+      "malware": "CECbot",
+      "confidence": 100,
+      "first_seen": "2026-12-07 18:04:26 UTC",
+      "tags": [
+        "Android",
+        "botnet",
+        "CECbot",
+        "DDoS"
+      ],
+      "reference": "https://github.com/deepfield/public-research/tree/main/cecbot",
+      "summary_tr": "Android tabanlı botnet faaliyetleri ve DDoS saldırıları gerçekleştiren CECbot zararlısının iletişim adresidir. Botnet ağına dahil olma riski taşır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2081090",
+      "ioc": "www.reunion.ammoski.com",
+      "ioc_type": "domain",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-07 17:51:58 UTC",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "reference": null,
+      "summary_tr": "StrelaStealer zararlısının operasyonel altyapısında yer alan bir alan adıdır. Kurumsal ağlar için yüksek risk teşkil eder.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2080980",
+      "ioc": "192.253.229.244:999",
+      "ioc_type": "ip:port",
+      "malware": "ValleyRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-07 17:51:05 UTC",
+      "tags": [
+        "BYOVD",
+        "DLL-sideloading",
+        "tax-lure",
+        "vhd"
+      ],
+      "reference": "",
+      "summary_tr": "",
+      "severity": "unknown"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2080977",
+      "ioc": "pixeloy.top",
+      "ioc_type": "domain",
+      "malware": "ValleyRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-07 17:51:03 UTC",
+      "tags": [
+        "BYOVD",
+        "DLL-sideloading",
+        "tax-lure",
+        "vhd"
+      ],
+      "reference": "",
+      "summary_tr": "ValleyRAT kampanyalarında kullanılan zararlı bir domaindir. BYOVD ve DLL sideloading teknikleriyle sistemlere sızabilir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2080978",
+      "ioc": "192.253.229.244:443",
+      "ioc_type": "ip:port",
+      "malware": "ValleyRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-07 17:51:02 UTC",
+      "tags": [
+        "BYOVD",
+        "DLL-sideloading",
+        "tax-lure",
+        "vhd"
+      ],
+      "reference": "",
+      "summary_tr": "ValleyRAT zararlısının iletişim kurduğu C2 sunucusunun IP ve port adresidir. Kritik düzeyde tehdit oluşturur.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2080979",
+      "ioc": "192.253.229.244:80",
+      "ioc_type": "ip:port",
+      "malware": "ValleyRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-07 17:51:01 UTC",
+      "tags": [
+        "BYOVD",
+        "DLL-sideloading",
+        "tax-lure",
+        "vhd"
+      ],
+      "reference": "",
+      "summary_tr": "ValleyRAT operasyonlarına ait bu ağ noktası, zararlı trafik iletimi için kullanılmaktadır. Acil engelleme gerektirir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2081016",
+      "ioc": "https://tmjet.org/linktofile/stream/Hr2AiVBUEmqPaQhZ/Vision-98373.apk?dl=1",
+      "ioc_type": "url",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-07 17:50:58 UTC",
+      "tags": [
+        "Android",
+        "apk",
+        "stealer"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/9f724feb0b4a143be08a3448698f4c39aec6484798672978fa9a834753d16dfb/",
+      "summary_tr": "Android cihazları hedefleyen ve 'stealer' türü zararlı barındıran bir APK dosyasına yönlendirir. Mobil güvenlik açısından tehlikelidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2081017",
+      "ioc": "https://reefrapids4241.vercel.app/zenith2997.msi",
+      "ioc_type": "url",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-07 17:50:58 UTC",
+      "tags": [
+        "msi",
+        "WARDENStealer",
+        "Windows"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/316a5f1c5dbee49d7f7d438131224669223e67ae0a8b300bc47d657dd6b330ef/",
+      "summary_tr": "WARDENStealer ailesine ait Windows zararlı yazılımını indiren bir MSI bağlantısıdır. Hassas bilgileri çalmayı amaçlar.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2081018",
+      "ioc": "https://microsofttelemetryservices.st/api/payload/exe",
+      "ioc_type": "url",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-07 17:50:58 UTC",
+      "tags": [
+        "exe",
+        "RemusStealer",
+        "stealer",
+        "Windows"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/147fd3dd7a77d992e97c47939f9c6c8b2be5da37b2a5f153c9d28ac01325f5d3/",
+      "summary_tr": "RemusStealer zararlısının yürütülebilir dosyasını barındıran ve veri hırsızlığı için kullanılan bir URL'dir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2081019",
+      "ioc": "https://microsofttelemetryservices.st/api/session",
+      "ioc_type": "url",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-07 17:50:57 UTC",
+      "tags": [
+        "c2",
+        "RemusStealer",
+        "stealer"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/147fd3dd7a77d992e97c47939f9c6c8b2be5da37b2a5f153c9d28ac01325f5d3/",
+      "summary_tr": "RemusStealer zararlısı için C2 komuta kontrol ve oturum yönetim merkezi olarak görev yapar. Yüksek risklidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2081020",
+      "ioc": "wallmona.com",
+      "ioc_type": "domain",
+      "malware": "Unknown RAT",
+      "confidence": 100,
+      "first_seen": "2026-12-07 17:50:56 UTC",
+      "tags": [
+        "c2",
+        "NodeJS",
+        "RAT",
+        "Windows"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/69c97192341aca1e9248e014455554372d9fee484b142b860cd81a99a1a7af4c/",
+      "summary_tr": "NodeJS tabanlı bilinmeyen bir RAT (Uzaktan Erişim Trojansı) altyapısına ait domaindir. Sistem üzerinde tam kontrol sağlayabilir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2081022",
+      "ioc": "https://setorderta.rest/d/f1haw25",
+      "ioc_type": "url",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-07 17:50:56 UTC",
+      "tags": [
+        "exe",
+        "stealer",
+        "WARDENStealer",
+        "Windows"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/209ca7a3b6eeed30069e78f57a875a661e52e7822cbd697ab38238d61186f1ca/",
+      "summary_tr": "WARDENStealer zararlısının payload dosyasını sunan bir indirme bağlantısıdır. Bilgi sızıntısına yol açabilir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2081023",
+      "ioc": "https://setorderta.rest/d/g1ebjwp",
+      "ioc_type": "url",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-07 17:50:55 UTC",
+      "tags": [
+        "exe",
+        "stealer",
+        "WARDENStealer",
+        "Windows"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/239353b5869ac5cecf4908d47f86dcb1adc4975019dce2628ffe336d45bb0bb1/",
+      "summary_tr": "WARDENStealer kampanyası kapsamında zararlı yazılım dağıtan bir URL adresidir. Güvenlik duvarlarında engellenmelidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2081024",
+      "ioc": "http://121.196.227.84:8084/?a=d64&h=121.196.227.84&t=ws_&p=8084",
+      "ioc_type": "url",
+      "malware": "VShell",
+      "confidence": 100,
+      "first_seen": "2026-12-07 17:50:54 UTC",
+      "tags": [
+        "macho",
+        "macOS",
+        "Vshell",
+        "x86-64"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/cf9ac12103b986ce7ca4e3a61ae48ee4579901e5701173dec202bbfe46f234b9/",
+      "summary_tr": "macOS platformunu hedefleyen VShell zararlısının dağıtım ve komuta kontrol URL'sidir. Apple sistemleri için ciddi tehdittir.",
+      "severity": "high"
+    },
     {
       "source": "threatfox",
       "id": "threatfox-2075037",
@@ -2966,346 +3302,6 @@
       ],
       "reference": null,
       "summary_tr": "Vidar zararlısının komuta kontrol sunucularına erişmek için kullandığı zararlı bağlantılardan biridir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997297",
-      "ioc": "https://sc.agitawin.org/g5/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:45:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar bilgi hırsızı zararlı yazılımının C2 iletişimi için kullandığı bir URL'dir. Hassas verilerin sızdırılmasına yol açabileceğinden yüksek risk taşır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997296",
-      "ioc": "2b50e5b94112f9f2688b94fc760f1801ad21a0c391e9026dbc1da9cadf0fb1ae",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:44:56 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "haven",
-        "macOS"
-      ],
-      "reference": "https://hybrid-analysis.com/sample/2b50e5b94112f9f2688b94fc760f1801ad21a0c391e9026dbc1da9cadf0fb1ae",
-      "summary_tr": "macOS sistemlerini hedef alan AMOS bilgi hırsızı zararlı yazılımına ait SHA256 özet değeridir. Kimlik bilgileri ve cüzdan verilerini çalması nedeniyle kritik önem arz eder.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997294",
-      "ioc": "6e5a57485938d1cd0e806eb95f856fb1db3fff29f875e5a96e5f381d4656a2e3",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:41:07 UTC",
-      "tags": [
-        "Amos",
-        "chant",
-        "ClickFix",
-        "Foxveil",
-        "macOS"
-      ],
-      "reference": "https://hybrid-analysis.com/sample/6e5a57485938d1cd0e806eb95f856fb1db3fff29f875e5a96e5f381d4656a2e3",
-      "summary_tr": "macOS platformunu hedefleyen AMOS zararlı yazılımının dosya hash değeridir. Sistem güvenliğini doğrudan tehdit ettiği için yüksek risklidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997293",
-      "ioc": "https://sc.agitawin.org/y/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:40:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar stealer zararlısının komuta kontrol sunucusuna erişim sağlayan bir URL'dir. Veri güvenliği açısından tehlikelidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997290",
-      "ioc": "www.forextmx.com",
-      "ioc_type": "domain",
-      "malware": "AsyncRAT",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:39:59 UTC",
-      "tags": [
-        "ScamC2",
-        "ST5",
-        "ST7"
-      ],
-      "reference": null,
-      "summary_tr": "AsyncRAT zararlı yazılımının faaliyetleri için kullanılan bir C2 alan adıdır. Uzaktan erişim ve kontrol tehlikesi barındırır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997291",
-      "ioc": "xmkmaxx.com",
-      "ioc_type": "domain",
-      "malware": "AsyncRAT",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:39:59 UTC",
-      "tags": [
-        "ScamC2",
-        "ST5",
-        "ST7"
-      ],
-      "reference": null,
-      "summary_tr": "AsyncRAT kampanyalarıyla ilişkili zararlı bir alan adıdır. Yetkisiz uzaktan erişim riskine karşı engellenmelidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997292",
-      "ioc": "zenithlock.cc",
-      "ioc_type": "domain",
-      "malware": "AsyncRAT",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:39:59 UTC",
-      "tags": [
-        "ScamC2",
-        "ST5",
-        "ST7"
-      ],
-      "reference": null,
-      "summary_tr": "AsyncRAT komuta kontrol altyapısının bir parçası olan alan adıdır. Kritik sistemlerin ele geçirilmesine yol açabilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997269",
-      "ioc": "shelldp.com",
-      "ioc_type": "domain",
-      "malware": "AsyncRAT",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:39:58 UTC",
-      "tags": [
-        "ScamC2",
-        "ST5",
-        "ST7"
-      ],
-      "reference": null,
-      "summary_tr": "AsyncRAT zararlısının iletişim kurduğu tespit edilen alan adıdır. Ağ güvenliği için yüksek risk oluşturur.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997270",
-      "ioc": "siircgsy.shop",
-      "ioc_type": "domain",
-      "malware": "AsyncRAT",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:39:58 UTC",
-      "tags": [
-        "ScamC2",
-        "ST5",
-        "ST7"
-      ],
-      "reference": null,
-      "summary_tr": "AsyncRAT altyapısına hizmet eden zararlı bir alan adıdır. Casusluk ve veri hırsızlığı amaçlı kullanılabilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997271",
-      "ioc": "skillingbloc.cc",
-      "ioc_type": "domain",
-      "malware": "AsyncRAT",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:39:58 UTC",
-      "tags": [
-        "ScamC2",
-        "ST5",
-        "ST7"
-      ],
-      "reference": null,
-      "summary_tr": "AsyncRAT zararlısının C2 trafiğinde yer alan alan adıdır. Ağ çevre birimlerinde engellenmesi gereklidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997272",
-      "ioc": "starshinhub.cc",
-      "ioc_type": "domain",
-      "malware": "AsyncRAT",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:39:58 UTC",
-      "tags": [
-        "ScamC2",
-        "ST5",
-        "ST7"
-      ],
-      "reference": null,
-      "summary_tr": "AsyncRAT operasyonlarıyla bağlantılı bir alan adıdır. Zararlı aktivite potansiyeli yüksektir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997273",
-      "ioc": "texmarketstltd.com",
-      "ioc_type": "domain",
-      "malware": "AsyncRAT",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:39:58 UTC",
-      "tags": [
-        "ScamC2",
-        "ST5",
-        "ST7"
-      ],
-      "reference": null,
-      "summary_tr": "AsyncRAT zararlısı tarafından kullanılan komuta kontrol alan adıdır. Sistem bütünlüğünü tehdit eder.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997274",
-      "ioc": "thinkinternalversionadvanced.vip",
-      "ioc_type": "domain",
-      "malware": "AsyncRAT",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:39:58 UTC",
-      "tags": [
-        "ScamC2",
-        "ST5",
-        "ST7"
-      ],
-      "reference": null,
-      "summary_tr": "AsyncRAT altyapısına ait olan ve zararlı iletişiminde kullanılan alan adıdır. Yüksek risk seviyesindedir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997275",
-      "ioc": "thinkmarketsglobaltrades.com",
-      "ioc_type": "domain",
-      "malware": "AsyncRAT",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:39:58 UTC",
-      "tags": [
-        "ScamC2",
-        "ST5",
-        "ST7"
-      ],
-      "reference": null,
-      "summary_tr": "AsyncRAT zararlısının C2 faaliyetleri için kullandığı tespit edilen alan adıdır. Acil engelleme gerektirir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997276",
-      "ioc": "timglm-vip.cc",
-      "ioc_type": "domain",
-      "malware": "AsyncRAT",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:39:58 UTC",
-      "tags": [
-        "ScamC2",
-        "ST5",
-        "ST7"
-      ],
-      "reference": null,
-      "summary_tr": "AsyncRAT operasyonlarında kullanılan zararlı bir alan adıdır. Yetkisiz erişim riski taşır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997277",
-      "ioc": "tradepxm.com",
-      "ioc_type": "domain",
-      "malware": "AsyncRAT",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:39:58 UTC",
-      "tags": [
-        "ScamC2",
-        "ST5",
-        "ST7"
-      ],
-      "reference": null,
-      "summary_tr": "AsyncRAT zararlısının komuta kontrol sunucusu olarak görev yapan alan adıdır. Yüksek risklidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997278",
-      "ioc": "trading212hub.cc",
-      "ioc_type": "domain",
-      "malware": "AsyncRAT",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:39:58 UTC",
-      "tags": [
-        "ScamC2",
-        "ST5",
-        "ST7"
-      ],
-      "reference": null,
-      "summary_tr": "AsyncRAT altyapısıyla ilişkili zararlı alan adıdır. Güvenlik duvarı kurallarında engellenmelidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997279",
-      "ioc": "tradtxm.com",
-      "ioc_type": "domain",
-      "malware": "AsyncRAT",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:39:58 UTC",
-      "tags": [
-        "ScamC2",
-        "ST5",
-        "ST7"
-      ],
-      "reference": null,
-      "summary_tr": "AsyncRAT zararlısının ağ iletişiminde kullandığı alan adıdır. Veri sızıntısı riskine yol açabilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997280",
-      "ioc": "trazetreding.com",
-      "ioc_type": "domain",
-      "malware": "AsyncRAT",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:39:58 UTC",
-      "tags": [
-        "ScamC2",
-        "ST5",
-        "ST7"
-      ],
-      "reference": null,
-      "summary_tr": "AsyncRAT C2 altyapısının bir parçası olan zararlı alan adıdır. Kritik tehditler arasında yer alır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-1997281",
-      "ioc": "user.easymarketspr.com",
-      "ioc_type": "domain",
-      "malware": "AsyncRAT",
-      "confidence": 100,
-      "first_seen": "2026-10-27 11:39:58 UTC",
-      "tags": [
-        "ScamC2",
-        "ST5",
-        "ST7"
-      ],
-      "reference": null,
-      "summary_tr": "AsyncRAT zararlısının iletişim kurduğu tespit edilen alan adıdır. Kurumsal ağlar için yüksek risk arz eder.",
       "severity": "high"
     }
   ]
