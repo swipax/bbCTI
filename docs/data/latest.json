@@ -1,6 +1,318 @@
 {
-  "updated_at": "2026-12-07T18:45:39.263825+00:00",
+  "updated_at": "2026-12-09T20:12:06.168740+00:00",
   "items": [
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086627",
+      "ioc": "l8.bejototto.org",
+      "ioc_type": "domain",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-12-09 20:05:34 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Vidar bilgi hırsızı zararlı yazılımı ile ilişkili bir etki alanıdır. Hassas kullanıcı verilerini çalmak için komuta kontrol sunucusu olarak kullanılır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086615",
+      "ioc": "7ejr7j1s.icansbc.org",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-09 19:45:22 UTC",
+      "tags": [
+        "ClearFake",
+        "mac-0x68dc",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "macOS sistemlerini hedef alan ClearFake kampanyasıyla bağlantılı bir etki alanıdır. Sahte güncellemeler yoluyla zararlı yazılım yaymakta kullanılır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086598",
+      "ioc": "icansbc.org",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-09 19:40:08 UTC",
+      "tags": [
+        "ClearFake"
+      ],
+      "reference": null,
+      "summary_tr": "ClearFake zararlı yazılım altyapısının bir parçası olan ana etki alanıdır. Tarayıcı tabanlı saldırılar ve zararlı yönlendirmeler için kritik önem taşır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086538",
+      "ioc": "du8e07k9.jnmrf.org",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-09 19:24:09 UTC",
+      "tags": [
+        "ClearFake",
+        "mac-0xdcf2",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "macOS kullanıcılarını hedefleyen ClearFake kampanyasına ait alt etki alanıdır. Zararlı payloads dağıtımı için kullanılmaktadır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086537",
+      "ioc": "jnmrf.org",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-09 19:20:12 UTC",
+      "tags": [
+        "9December2026",
+        "ClearFake",
+        "Commandline",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "ClearFake zararlı yazılımının dağıtımında kullanılan kök etki alanlarından biridir. macOS ve komut satırı tabanlı saldırılarla ilişkilidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086536",
+      "ioc": "b.bejototto.org",
+      "ioc_type": "domain",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-12-09 19:10:34 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Vidar bilgi hırsızlığı yazılımının iletişim kurduğu etki alanlarından biridir. Kimlik bilgisi ve cüzdan hırsızlığı faaliyetlerinde aktif rol oynar.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086535",
+      "ioc": "s.bejototto.org",
+      "ioc_type": "domain",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-12-09 19:05:35 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Vidar zararlısının veri sızdırma ve komuta kontrol işlemleri için kullandığı bir etki alanıdır. Kurumsal ağlar için yüksek risk arz eder.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086533",
+      "ioc": "k.mata1.net",
+      "ioc_type": "domain",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-12-09 19:05:34 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Vidar bilgi hırsızının altyapısına ait bir etki alanıdır. Hassas verilerin saldırgana iletilmesini sağlar.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086534",
+      "ioc": "vml.bdy108.org",
+      "ioc_type": "domain",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-12-09 19:05:34 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Vidar zararlı yazılımının operasyonlarında kullanılan alt etki alanıdır. Zararlı yazılım faaliyetlerinin sürekliliğini destekler.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086531",
+      "ioc": "202.79.169.191:8080",
+      "ioc_type": "ip:port",
+      "malware": "VShell",
+      "confidence": 100,
+      "first_seen": "2026-12-09 19:05:07 UTC",
+      "tags": [
+        "Vshell"
+      ],
+      "reference": null,
+      "summary_tr": "VShell zararlı yazılımı ile ilişkilendirilen bir IP ve port adresidir. Uzaktan erişim ve yetkisiz komut çalıştırma amaçlı kullanılmaktadır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086532",
+      "ioc": "206.119.189.208:7777",
+      "ioc_type": "ip:port",
+      "malware": "VShell",
+      "confidence": 100,
+      "first_seen": "2026-12-09 19:05:07 UTC",
+      "tags": [
+        "Vshell"
+      ],
+      "reference": null,
+      "summary_tr": "VShell backdoor yazılımının iletişim kurduğu hedef IP adresidir. Ağ güvenliği açısından kritik bir tehdit oluşturur.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086530",
+      "ioc": "139.159.217.241:20083",
+      "ioc_type": "ip:port",
+      "malware": "VShell",
+      "confidence": 100,
+      "first_seen": "2026-12-09 19:05:06 UTC",
+      "tags": [
+        "Vshell"
+      ],
+      "reference": null,
+      "summary_tr": "VShell zararlısının aktivite gösterdiği bir ağ uç noktasıdır. Yetkisiz erişim teşebbüsleri için izlenmelidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086529",
+      "ioc": "23.248.211.235:22",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "first_seen": "2026-12-09 19:05:05 UTC",
+      "tags": [
+        "Viper"
+      ],
+      "reference": null,
+      "summary_tr": "Viper zararlı yazılım ailesiyle bağlantılı olduğu düşünülen bir SSH/IP adresidir. Uzaktan yönetim protokolleri üzerinden sızma faaliyetlerinde kullanılabilir.",
+      "severity": "medium"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086512",
+      "ioc": "2xf5lfe6.interiorglaze.co.uk",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-09 18:30:58 UTC",
+      "tags": [
+        "ClearFake",
+        "mac-0x0f14",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "macOS platformunu hedef alan ClearFake zararlısının alt etki alanıdır. Kullanıcıları kandırarak zararlı dosya indirtmeyi amaçlar.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086511",
+      "ioc": "interiorglaze.co.uk",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-09 18:28:33 UTC",
+      "tags": [
+        "9December2026",
+        "ClearFake",
+        "Commandline",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "ClearFake kampanyasının ana etki alanlarından biridir. Mac sistemleri hedef alan zararlı komut dosyalarının barındırıldığı tespit edilmiştir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086497",
+      "ioc": "k9.bejototto.org",
+      "ioc_type": "domain",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-12-09 18:05:34 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Vidar bilgi hırsızının komuta kontrol sunucularından birini barındıran etki alanıdır. Veri sızıntısına yol açabileceğinden tehlikelidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086492",
+      "ioc": "77.239.124.172:9111",
+      "ioc_type": "ip:port",
+      "malware": "Mirai",
+      "confidence": 100,
+      "first_seen": "2026-12-09 17:42:23 UTC",
+      "tags": [
+        "Mirai"
+      ],
+      "reference": "",
+      "summary_tr": "Mirai botnet ailesine ait zararlı bir IP ve port adresidir. DDoS saldırıları ve IoT cihazlarının ele geçirilmesi faaliyetlerinde kullanılır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086479",
+      "ioc": "v.lux12.net",
+      "ioc_type": "domain",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-12-09 17:10:34 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Vidar zararlısının veri alışverişi yaptığı alt etki alanıdır. Hassas bilgilerin çalınmasında rol oynar.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086480",
+      "ioc": "lux12.net",
+      "ioc_type": "domain",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-12-09 17:10:34 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Vidar bilgi hırsızı altyapısına ait kök etki alanıdır. Zararlı yazılımın merkezi komuta zincirinin bir parçasını oluşturur.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2086478",
+      "ioc": "n0.bejototto.org",
+      "ioc_type": "domain",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-12-09 17:05:34 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Vidar zararlısı operasyonlarında kullanılan etki alanlarından biridir. Güvenlik duvarı kurallarında engellenmelidir.",
+      "severity": "high"
+    },
     {
       "source": "threatfox",
       "id": "threatfox-2081216",
@@ -2976,332 +3288,6 @@
       ],
       "reference": "https://github.com/deepfield/public-research/tree/main/jackskid",
       "summary_tr": "DDoS ve botnet faaliyetleriyle bilinen Jackskid/Mirai zararlilarina ait komuta-kontrol sunucusu IP adresidir. Acil engelleme gerektirir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001447",
-      "ioc": "e4830ef4d0dbdd1379f569c217404a9f3da94904c260645a1ef74ca8543e5f55",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:25:55 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "forge",
-        "Foxveil",
-        "macOS"
-      ],
-      "reference": "https://hybrid-analysis.com/sample/e4830ef4d0dbdd1379f569c217404a9f3da94904c260645a1ef74ca8543e5f55",
-      "summary_tr": "macOS sistemleri hedef alan AMOS bilgi hırsızı zararlısının SHA256 özet değeridir. Hassas verileri çalma yeteneği nedeniyle yüksek risk taşır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001446",
-      "ioc": "https://md.airbet.org/u/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:25:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar bilgi hırsızı zararlısı tarafından kullanılan zararlı bir URL'dir. Kimlik bilgilerini ve hassas verileri sızdırmak için kullanılır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001445",
-      "ioc": "f444121159ca7b2f0b6fc98574aca42dccaf33879b1c9cd280aacb4cc3df2eae",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:21:29 UTC",
-      "tags": [
-        "Amos",
-        "boost",
-        "ClickFix",
-        "Foxveil",
-        "macOS"
-      ],
-      "reference": "https://hybrid-analysis.com/sample/f444121159ca7b2f0b6fc98574aca42dccaf33879b1c9cd280aacb4cc3df2eae",
-      "summary_tr": "macOS kullanıcılarını hedefleyen AMOS zararlısına ait bir dosya hash değeridir. Sistem güvenliğini doğrudan tehdit eder.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001444",
-      "ioc": "https://md.airbet.org/gg/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:20:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar zararlısının komuta ve kontrol (C2) iletişiminde kullandığı zararlı bir bağlantıdır. Engellenmesi hayati önem taşır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001436",
-      "ioc": "kfsesbn5.paars.poker",
-      "ioc_type": "domain",
-      "malware": "ClearFake",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:17:40 UTC",
-      "tags": [
-        "ClearFake",
-        "mac-0xa07e",
-        "macOS"
-      ],
-      "reference": null,
-      "summary_tr": "ClearFake kampanyasıyla ilişkili ve macOS kullanıcılarını hedefleyen zararlı bir alan adıdır. Sahte güncellemeler yoluyla bulaşır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001435",
-      "ioc": "5ace5227e537ad58d03350d767d26b123f9a92ca8eaeb2f60892dd8dad0ab50d",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:17:01 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "macOS",
-        "stratos"
-      ],
-      "reference": "https://hybrid-analysis.com/sample/5ace5227e537ad58d03350d767d26b123f9a92ca8eaeb2f60892dd8dad0ab50d",
-      "summary_tr": "macOS platformunu hedefleyen AMOS bilgi hırsızına ait SHA256 hash değeridir. Veri sızıntısına yol açabilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001434",
-      "ioc": "https://md.airbet.org/ic/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:15:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar bilgi hırsızı zararlısının veri alışverişi için kullandığı tespit edilen bir URL'dir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001433",
-      "ioc": "adc57ba1d689459ea85efc0095abb8207fd53e6adb9b7219189bc9e18f046252",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:12:50 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "grove",
-        "macOS"
-      ],
-      "reference": "https://hybrid-analysis.com/sample/adc57ba1d689459ea85efc0095abb8207fd53e6adb9b7219189bc9e18f046252",
-      "summary_tr": "AMOS macOS zararlısına ait bu dosya hash değeri, sistemdeki hassas bilgileri hedef alan bir saldırının göstergesidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001432",
-      "ioc": "https://md.airbet.org/sd/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:10:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar zararlısı tarafından kullanılan ve zararlı aktivitelere aracılık eden bir URL adresidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001429",
-      "ioc": "e3368a579486767e8762b37d11f6b40060471163a2d077c7039329f00e1974c8",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:08:36 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "frame97",
-        "macOS"
-      ],
-      "reference": "https://hybrid-analysis.com/sample/e3368a579486767e8762b37d11f6b40060471163a2d077c7039329f00e1974c8",
-      "summary_tr": "macOS sistemler üzerinde çalışan AMOS bilgi hırsızının kimlik doğrulama ve veri çalma operasyonlarında kullandığı dosya imzetisidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001428",
-      "ioc": "https://fastly.jsdelivr.net/gh/sdedyk172/ad8f6908-5019-42ff-a88e-b8279bfaed84/9cc8ac42-ee34-4250-bfee-d893438a3b3b",
-      "ioc_type": "url",
-      "malware": "ClearFake",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:08:30 UTC",
-      "tags": [
-        "ClearFake"
-      ],
-      "reference": null,
-      "summary_tr": "ClearFake zararlı yazılım kampanyası kapsamında kullanılan ve kötü amaçlı içerik barındıran bir URL'dir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001427",
-      "ioc": "https://md.airbet.org/nb/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:05:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar bilgi hırsızının operasyonel altyapısına ait zararlı bir bağlantıdır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001426",
-      "ioc": "47.103.70.55:8080",
-      "ioc_type": "ip:port",
-      "malware": "Cobalt Strike",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:05:08 UTC",
-      "tags": [
-        "CobaltStrike"
-      ],
-      "reference": null,
-      "summary_tr": "Cobalt Strike saldırı çerçevesinin C2 iletişimi için kullandığı IP ve port adresidir. Ağ güvenliği için kritik risk oluşturur.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001425",
-      "ioc": "47.103.70.55:80",
-      "ioc_type": "ip:port",
-      "malware": "Cobalt Strike",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:05:07 UTC",
-      "tags": [
-        "CobaltStrike"
-      ],
-      "reference": null,
-      "summary_tr": "Cobalt Strike yapıları tarafından uzaktan erişim ve kontrol amacıyla kullanılan bir uç nokta adresidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001424",
-      "ioc": "47.103.70.55:443",
-      "ioc_type": "ip:port",
-      "malware": "Cobalt Strike",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:05:06 UTC",
-      "tags": [
-        "CobaltStrike"
-      ],
-      "reference": null,
-      "summary_tr": "Cobalt Strike zararlısının şifreli iletişim kurmak için kullandığı şüpheli IP ve port kombinasyonudur.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001423",
-      "ioc": "47.103.70.55:22",
-      "ioc_type": "ip:port",
-      "malware": "Cobalt Strike",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:05:06 UTC",
-      "tags": [
-        "CobaltStrike"
-      ],
-      "reference": null,
-      "summary_tr": "Cobalt Strike faaliyetleriyle ilişkilendirilen, SSH servisi üzerinden yürütülen potansiyel bir saldırı uç noktasıdır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001422",
-      "ioc": "8.138.27.20:8084",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:05:04 UTC",
-      "tags": [
-        "Vshell"
-      ],
-      "reference": null,
-      "summary_tr": "VShell zararlısının iletişim kurduğu ve uzaktan komuta imkanı sağlayan zararlı bir IP ve port adresidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001421",
-      "ioc": "371ee72dde7a8848fe2a4470b40c62037a8e1bf8c1cf03d7c1c435e61c1d05d0",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:04:18 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "frame",
-        "macOS"
-      ],
-      "reference": "https://hybrid-analysis.com/sample/371ee72dde7a8848fe2a4470b40c62037a8e1bf8c1cf03d7c1c435e61c1d05d0",
-      "summary_tr": "macOS kullanıcılarını hedef alan AMOS zararlısının tespit edilen bir diğer SHA256 hash değeridir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001419",
-      "ioc": "https://ym.airbet.org/r3/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:00:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar bilgi hırsızı zararlısının veri sızdırma faaliyetlerinde kullandığı tespit edilen zararlı bir URL'dir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2001418",
-      "ioc": "https://s.bamto.org/w/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-29 12:00:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar zararlısının komuta kontrol sunucularına erişmek için kullandığı zararlı bağlantılardan biridir.",
       "severity": "high"
     }
   ]
