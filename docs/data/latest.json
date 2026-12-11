@@ -1,6 +1,341 @@
 {
-  "updated_at": "2026-12-09T20:12:06.168740+00:00",
+  "updated_at": "2026-12-11T23:00:24.884889+00:00",
   "items": [
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091748",
+      "ioc": "tgyj3ylu.lanconjfc.co.uk",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-11 22:45:20 UTC",
+      "tags": [
+        "ClearFake",
+        "mac-0x0f14",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "ClearFake zararlısı ile ilişkili bir alan adıdır. macOS sistemlerini hedef alan bu tür altyapılar genellikle sahte güncellemeler yoluyla zararlı yazılım yaymak için kullanılır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091747",
+      "ioc": "hpg02dn7.kaisar888alt.fun",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-11 22:45:17 UTC",
+      "tags": [
+        "ClearFake",
+        "mac-0xdcf2",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "ClearFake zararlı yazılım kampanyasında kullanılan zararlı bir alan adıdır. macOS kullanıcılarını hedefleyen bu altyapı, kimlik avı ve kötü amaçlı yönlendirmeler için kritik önem taşır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091746",
+      "ioc": "mlycdrsv.mbahtogel.info",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-11 22:43:39 UTC",
+      "tags": [
+        "ClearFake",
+        "mac-0x236d",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "ClearFake kampanyasına ait bir komuta-kontrol veya dağıtım alan adıdır. macOS platformuna yönelik zararlı içeriklerin iletilmesinde rol oynar.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091745",
+      "ioc": "9bi9jn2p.mancomunidadbajoandarax.org",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-11 22:42:46 UTC",
+      "tags": [
+        "ClearFake",
+        "mac-0xa07e",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "ClearFake zararlısı ile bağlantılı bir alan adıdır. macOS kullanıcılarını hedef alan sosyal mühendislik saldırılarında aktif olarak kullanılmaktadır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091742",
+      "ioc": "mancomunidadbajoandarax.org",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-11 22:35:52 UTC",
+      "tags": [
+        "11December2026",
+        "ClearFake",
+        "Commandline",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "ClearFake zararlı yazılımının altyapısında kullanılan ana alan adlarından biridir. macOS sistemleri hedef alan komut satırı tabanlı saldırılarla ilişkilidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091737",
+      "ioc": "mbahtogel.info",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-11 22:35:40 UTC",
+      "tags": [
+        "11December2026",
+        "ClearFake",
+        "Commandline",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "ClearFake kampanyası kapsamında tespit edilen bir alan adıdır. macOS hedefli zararlı yazılım dağıtım faaliyetlerinde kritik rol oynamaktadır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091732",
+      "ioc": "kaisar888alt.fun",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-11 22:35:27 UTC",
+      "tags": [
+        "11December2026",
+        "ClearFake",
+        "Commandline",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "ClearFake zararlısının operasyonel altyapısına ait bir alan adıdır. macOS kullanıcılarına yönelik saldırı zincirinin bir parçasını oluşturur.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091731",
+      "ioc": "lanconjfc.co.uk",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-11 22:35:16 UTC",
+      "tags": [
+        "11December2026",
+        "ClearFake",
+        "Commandline",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "ClearFake zararlı yazılım ailesiyle ilişkilendirilen bir alan adıdır. macOS sistemleri hedef alan kampanyalarda aktif olarak kullanılmaktadır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091730",
+      "ioc": "c4b988a75eedf2a1bb3e8e415b5e6aeb4a2eda89a7fda214b07429e21f37b2c6",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "confidence": 100,
+      "first_seen": "2026-12-11 22:33:44 UTC",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "macOS"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/dc6241f431769f415e79b5b356dc547e74f99d17ab276553f661332def9c5f74/",
+      "summary_tr": "macOS platformunu hedefleyen AMOS (Atomic macOS Stealer) bilgi hırsızı zararlısının dosya hash değeridir. Hassas kullanıcı verilerini çalmak için tasarlanmıştır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091726",
+      "ioc": "manual.ctisistemas.com.br",
+      "ioc_type": "domain",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-11 22:20:07 UTC",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "reference": null,
+      "summary_tr": "StrelaStealer bilgi hırsızı zararlısının iletişim kurduğu bir alan adıdır. E-posta yoluyla yayılarak hassas kimlik bilgilerini hedef alır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091725",
+      "ioc": "http://85.239.147.42/sosata",
+      "ioc_type": "url",
+      "malware": "Phorpiex",
+      "confidence": 100,
+      "first_seen": "2026-12-11 22:14:47 UTC",
+      "tags": [
+        "Download",
+        "phorpiex"
+      ],
+      "reference": null,
+      "summary_tr": "Phorpiex botnet ailesine ait zararlı yazılım indirmek için kullanılan bir URL'dir. Sistemlere ek zararlı yükler indirmek amacıyla kritik risk taşır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091721",
+      "ioc": "89.125.50.31:8080",
+      "ioc_type": "ip:port",
+      "malware": "AdaptixC2",
+      "confidence": 100,
+      "first_seen": "2026-12-11 22:05:08 UTC",
+      "tags": [
+        "Adaptix"
+      ],
+      "reference": null,
+      "summary_tr": "AdaptixC2 komuta-kontrol sunucusuna ait bir IP ve port adresidir. Yetkisiz erişim ve uzaktan yönetim faaliyetleri için kullanılmaktadır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091720",
+      "ioc": "89.125.50.31:80",
+      "ioc_type": "ip:port",
+      "malware": "AdaptixC2",
+      "confidence": 100,
+      "first_seen": "2026-12-11 22:05:08 UTC",
+      "tags": [
+        "Adaptix"
+      ],
+      "reference": null,
+      "summary_tr": "AdaptixC2 çatı yazılımının iletişim kurduğu sunucu adresidir. Saldırganların ağ içindeki hareketlerini koordine etmesini sağlar.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091719",
+      "ioc": "89.125.50.31:443",
+      "ioc_type": "ip:port",
+      "malware": "AdaptixC2",
+      "confidence": 100,
+      "first_seen": "2026-12-11 22:05:07 UTC",
+      "tags": [
+        "Adaptix"
+      ],
+      "reference": null,
+      "summary_tr": "AdaptixC2 altyapısına ait şifreli iletişim kanalı sağlayan bir IP ve port adresidir. Güvenlik duvarlarını aşmak için kritik bir göstergedir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091717",
+      "ioc": "https://inchurch.benthibeaux.com/c/campaign-eaaa0650533f41599ee2adbca2ef503d/9755fa752b3281541d18",
+      "ioc_type": "url",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "first_seen": "2026-12-11 22:03:40 UTC",
+      "tags": [
+        "device-code",
+        "eviltokens",
+        "phishing",
+        "redirector"
+      ],
+      "reference": "https://app.any.run/tasks/3e1c8277-5266-48b1-bef7-7920f159e6e6",
+      "summary_tr": "Kimlik avı ve cihaz kodu hırsızlığı (eviltokens) amaçlı kullanılan zararlı bir yönlendirici URL'dir. Kurumsal kimlik bilgilerini tehlikeye atabilir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091716",
+      "ioc": "https://sign-verify-2ff403a16d260ad4.share-docs.workers.dev/",
+      "ioc_type": "url",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "first_seen": "2026-12-11 22:02:30 UTC",
+      "tags": [
+        "device-code",
+        "DocuSign",
+        "eviltokens",
+        "phishing"
+      ],
+      "reference": "https://app.any.run/tasks/3e1c8277-5266-48b1-bef7-7920f159e6e6",
+      "summary_tr": "DocuSign temalı kimlik avı ve kimlik bilgisi hırsızlığı saldırılarında kullanılan zararlı bir bağlantıdır. Kullanıcıları kandırarak hassas bilgileri ele geçirmeyi amaçlar.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091714",
+      "ioc": "123.254.105.136:8080",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "first_seen": "2026-12-11 21:58:55 UTC",
+      "tags": [
+        "AOF",
+        "CyberStrikeAI"
+      ],
+      "reference": null,
+      "summary_tr": "CyberStrikeAI ve AOF etiketleriyle ilişkili şüpheli bir IP ve port adresidir. Potansiyel bir saldırı altyapısının parçasıdır.",
+      "severity": "medium"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091711",
+      "ioc": "108.163.157.100:8000",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "first_seen": "2026-12-11 21:52:16 UTC",
+      "tags": [
+        "AOF",
+        "Cairn"
+      ],
+      "reference": null,
+      "summary_tr": "Cairn ve AOF faaliyetleriyle bağlantılı şüpheli bir ağ uç noktasıdır. Tehdit avcılığı için izlenmesi gereken bir göstergedir.",
+      "severity": "medium"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091710",
+      "ioc": "dw4gma4l.linkbulantogel.shop",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-11 21:51:40 UTC",
+      "tags": [
+        "ClearFake",
+        "mac-0x68dc",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "ClearFake zararlısının macOS hedefli kampanyalarında kullanılan bir alan adıdır. Zararlı yazılım dağıtımında aktif rol oynar.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2091709",
+      "ioc": "13.58.231.137:8443",
+      "ioc_type": "ip:port",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "first_seen": "2026-12-11 21:48:44 UTC",
+      "tags": [
+        "AOF",
+        "PentAGI"
+      ],
+      "reference": null,
+      "summary_tr": "PentAGI ve AOF altyapısına ait şüpheli bir komuta-kontrol IP ve port adresidir. Ağ güvenliği açısından risk arz eder.",
+      "severity": "medium"
+    },
     {
       "source": "threatfox",
       "id": "threatfox-2086627",
@@ -2973,321 +3308,6 @@
       ],
       "reference": "https://hybrid-analysis.com/sample/71a6894ded805fe72b4dece08079454dcb97077b31be433d6b5ab30eee7e9958",
       "summary_tr": "ClickFix ve Foxveil etiketleriyle bilinen AMOS zararlisina ait hash degeridir. Sistem guvenligini dogrudan tehdit eder.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006241",
-      "ioc": "www.milfont.org",
-      "ioc_type": "domain",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "first_seen": "2026-10-31 11:49:53 UTC",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "reference": null,
-      "summary_tr": "Bu alan adi, hassas e-posta ve kimlik bilgilerini hedef alan StrelaStealer zararlisi tarafindan kullanilmaktadir. Kritik kurumsal verilerin sizdirilmasi acisindan yuksek risk tasir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006233",
-      "ioc": "www.kmdhalen.be",
-      "ioc_type": "domain",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "first_seen": "2026-10-31 11:25:41 UTC",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "reference": null,
-      "summary_tr": "StrelaStealer zararlisi ile iliskili olan bu domain, sistemlerdeki e-posta istemcisi verilerini calmak icin kullanilan komuta-kontrol altyapisinin bir parcasidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006232",
-      "ioc": "www.julianafernandespediatra.com.br",
-      "ioc_type": "domain",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "first_seen": "2026-10-31 11:14:19 UTC",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "reference": null,
-      "summary_tr": "E-posta yoluyla yayilan ve kimlik avi faaliyetlerinde kullanilan StrelaStealer zararlisina ait bir iletisim adresidir. Guvenlik duvarinda engellenmesi hayati onem tasir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006231",
-      "ioc": "https://cd.afktogel.org/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-31 11:05:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar bilgi hirsizi zararlisinin veri iletmek veya ikincil payload indirmek icin kullandigi zararli bir URL'dir. Kullanici verilerinin guvenligi icin buyuk tehdit olusturur.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006230",
-      "ioc": "cd.afktogel.org",
-      "ioc_type": "domain",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-31 11:05:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar infostealer zararlisinin operasyonlarinda kullandigi komuta-kontrol alan adidir. Hassas verilerin ele gecirilmesine yol acabilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006229",
-      "ioc": "https://r.au338.org/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-31 11:05:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar zararlisinin ag baglantisi kurmak icin eristigi zararli bir web adresidir. Kurum aglari icin yuksek risk barindirir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006228",
-      "ioc": "r.au338.org",
-      "ioc_type": "domain",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-10-31 11:05:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar bilgi hirsizi zararlisiyla baglantili olan bu domain, zararli yazilim faaliyetlerinin merkezlerinden biridir. Ag trafiginde izlenmelidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006227",
-      "ioc": "yzreuh97.bodes.store",
-      "ioc_type": "domain",
-      "malware": "ClearFake",
-      "confidence": 100,
-      "first_seen": "2026-10-31 11:05:48 UTC",
-      "tags": [
-        "ClearFake",
-        "mac-0x0f14",
-        "macOS"
-      ],
-      "reference": null,
-      "summary_tr": "macOS sistemlerini hedef alan ClearFake kampanyasiyla iliskili bir alan adidir. Sahte guncellemeler yoluyla kullanicilari zararli yazilim indirmeye yonlendirir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006226",
-      "ioc": "154.91.52.180:9097",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-31 11:05:04 UTC",
-      "tags": [
-        "Vshell"
-      ],
-      "reference": null,
-      "summary_tr": "VShell arka kapisi ile iliskili olan bu IP ve port kombinasyonu, yetkisiz uzaktan erisim saglamak amaciyla kullanilmaktadir. Ag guvenligi acisindan kritik seviyededir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006225",
-      "ioc": "154.91.52.179:9097",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-31 11:05:04 UTC",
-      "tags": [
-        "Vshell"
-      ],
-      "reference": null,
-      "summary_tr": "VShell zararlisina ait komuta-kontrol sunucusu olarak gorev yapan bir ag uc noktasidir. Sunucu ele gecirme riskine karsi acilen engellenmelidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006224",
-      "ioc": "154.91.55.189:9097",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-10-31 11:05:03 UTC",
-      "tags": [
-        "Vshell"
-      ],
-      "reference": null,
-      "summary_tr": "VShell arka kapi yaziliminin iletisim kurdugu tespit edilen zararli bir IP adresidir. Agda yetkisiz erisim girisimlerine isaret eder.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006218",
-      "ioc": "414e138f6d5ee5b863029e29ad0405bd2fa10a4f5f4401b9a06ac134873158c7",
-      "ioc_type": "sha256_hash",
-      "malware": "Mirai",
-      "confidence": 100,
-      "first_seen": "2026-10-31 10:56:20 UTC",
-      "tags": [
-        "elf",
-        "Mirai",
-        "upx"
-      ],
-      "reference": null,
-      "summary_tr": "IoT cihazlarini ve Linux sistemlerini hedef alan Mirai botnet turevi zararlinin dosya hash degeridir. DDoS saldirilarinda kullanilma amaci tasir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006213",
-      "ioc": "www.jancorinnecross.com",
-      "ioc_type": "domain",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "first_seen": "2026-10-31 10:54:07 UTC",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "reference": null,
-      "summary_tr": "StrelaStealer zararlisi tarafindan kullanilan ve kimlik bilgilerini hedef alan bir baska zararli alan adidir. Veri sizintisina yol acabilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006212",
-      "ioc": "securetds.beer",
-      "ioc_type": "domain",
-      "malware": "IClickFix",
-      "confidence": 100,
-      "first_seen": "2026-10-31 10:36:07 UTC",
-      "tags": [
-        "ClickFix"
-      ],
-      "reference": null,
-      "summary_tr": "ClickFix taktikleri ve sahte hata mesajlari yaymak icin kullanilan IClickFix altyapisinin bir parcasi olan domaindir. Kullanicilari kandirmak icin tasarlanmistir.",
-      "severity": "medium"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006210",
-      "ioc": "www.huzungozlum.com",
-      "ioc_type": "domain",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "first_seen": "2026-10-31 10:34:44 UTC",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "reference": null,
-      "summary_tr": "StrelaStealer zararlisinin ag faaliyetlerinde kullandigi tespit edilen bir diger zararli alan adidir. Kimlik avi ve veri calmak icin onemlidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006209",
-      "ioc": "h7iarqsz.bossbeycrown.click",
-      "ioc_type": "domain",
-      "malware": "ClearFake",
-      "confidence": 100,
-      "first_seen": "2026-10-31 10:32:07 UTC",
-      "tags": [
-        "ClearFake",
-        "mac-0x68dc",
-        "macOS"
-      ],
-      "reference": null,
-      "summary_tr": "macOS isletim sistemlerini hedefleyen ClearFake kampanyasi kapsaminda faaliyet gosteren alt alan adidir. Zararli icerik dagitiminda rol oynar.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006207",
-      "ioc": "bossbeycrown.click",
-      "ioc_type": "domain",
-      "malware": "ClearFake",
-      "confidence": 100,
-      "first_seen": "2026-10-31 10:30:04 UTC",
-      "tags": [
-        "ClearFake"
-      ],
-      "reference": null,
-      "summary_tr": "ClearFake zararli yazilim kampanyasinin ana dagitim agiyla baglantili bir domaindir. Genis olcekli enfeksiyonlara sebep olabilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006204",
-      "ioc": "47.97.243.66:8888",
-      "ioc_type": "ip:port",
-      "malware": "Cobalt Strike",
-      "confidence": 100,
-      "first_seen": "2026-10-31 10:20:03 UTC",
-      "tags": [
-        "CobaltStrike",
-        "cs-watermark-/submit.php"
-      ],
-      "reference": null,
-      "summary_tr": "Sizma testleri ve saldirganlar tarafindan yaygin olarak kullanilan Cobalt Strike cercevesine ait bir C2 sunucusudur. Agda aktif bir tehdidin gostergesidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006203",
-      "ioc": "172.233.108.189:443",
-      "ioc_type": "ip:port",
-      "malware": "Jackskid",
-      "confidence": 100,
-      "first_seen": "2026-10-31 10:16:40 UTC",
-      "tags": [
-        "botnet",
-        "DDoS",
-        "Jackskid",
-        "Mirai",
-        "rctea"
-      ],
-      "reference": "https://github.com/deepfield/public-research/tree/main/jackskid",
-      "summary_tr": "Jackskid ve Mirai turevi botnet aglarina dahil olan, DDoS saldirilarinda kullanilan bir IP adresidir. Ag performansini ve erisilebilirligi tehdit eder.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2006202",
-      "ioc": "172.233.108.128:443",
-      "ioc_type": "ip:port",
-      "malware": "Jackskid",
-      "confidence": 100,
-      "first_seen": "2026-10-31 10:16:40 UTC",
-      "tags": [
-        "botnet",
-        "DDoS",
-        "Jackskid",
-        "Mirai",
-        "rctea"
-      ],
-      "reference": "https://github.com/deepfield/public-research/tree/main/jackskid",
-      "summary_tr": "DDoS ve botnet faaliyetleriyle bilinen Jackskid/Mirai zararlilarina ait komuta-kontrol sunucusu IP adresidir. Acil engelleme gerektirir.",
       "severity": "high"
     }
   ]
