@@ -1,6 +1,324 @@
 {
-  "updated_at": "2026-12-11T23:00:24.884889+00:00",
+  "updated_at": "2026-12-13T21:03:29.563473+00:00",
   "items": [
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094913",
+      "ioc": "endgroup.tonysepulveda.com",
+      "ioc_type": "domain",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-13 20:42:38 UTC",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "reference": null,
+      "summary_tr": "StrelaStealer zararlısı ile ilişkili bir alan adıdır. Hassas e-posta ve kimlik bilgilerini çalmak için kullanılır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094898",
+      "ioc": "qtwdqrcg.lenslightphotographic.com",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-13 20:35:35 UTC",
+      "tags": [
+        "ClearFake",
+        "mac-0x68dc",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "macOS sistemlerini hedef alan ClearFake kampanyasıyla bağlantılı bir alan adıdır. Zararlı içerik dağıtımı için kullanılır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094897",
+      "ioc": "75882914f835e253f946c8ceefa0d3c4a3d332ee7f5de4790f8acd6055a007b2",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "confidence": 100,
+      "first_seen": "2026-12-13 20:29:20 UTC",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "macOS"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/75882914f835e253f946c8ceefa0d3c4a3d332ee7f5de4790f8acd6055a007b2/",
+      "summary_tr": "macOS kullanıcılarını hedefleyen AMOS (Atomic Stealer) bilgi hırsızı zararlısının dosya hash değeridir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094895",
+      "ioc": "bornitemerlon.info",
+      "ioc_type": "domain",
+      "malware": "SmartApeSG",
+      "confidence": 100,
+      "first_seen": "2026-12-13 20:28:22 UTC",
+      "tags": [
+        "SmartApeSG"
+      ],
+      "reference": "",
+      "summary_tr": "SmartApeSG zararlısı tarafından kullanılan ve kötü amaçlı betikler barındıran bir alan adıdır.",
+      "severity": "medium"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094896",
+      "ioc": "marcasitebarbican.info",
+      "ioc_type": "domain",
+      "malware": "SmartApeSG",
+      "confidence": 100,
+      "first_seen": "2026-12-13 20:28:22 UTC",
+      "tags": [
+        "SmartApeSG"
+      ],
+      "reference": "",
+      "summary_tr": "SmartApeSG zararlısının altyapısında kullanılan ve zararlı aktivitelere katılan bir alan adıdır.",
+      "severity": "medium"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094893",
+      "ioc": "https://bornitemerlon.info/handler/admin-dom.js",
+      "ioc_type": "url",
+      "malware": "SmartApeSG",
+      "confidence": 100,
+      "first_seen": "2026-12-13 20:27:50 UTC",
+      "tags": [
+        "SmartApeSG"
+      ],
+      "reference": "",
+      "summary_tr": "SmartApeSG zararlısının komuta ve kontrol veya yük dağıtımı amacıyla kullandığı zararlı bir JavaScript URL'sidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094894",
+      "ioc": "https://marcasitebarbican.info/callback/acl-core.js",
+      "ioc_type": "url",
+      "malware": "SmartApeSG",
+      "confidence": 100,
+      "first_seen": "2026-12-13 20:27:50 UTC",
+      "tags": [
+        "SmartApeSG"
+      ],
+      "reference": "",
+      "summary_tr": "SmartApeSG zararlısı ile ilişkili, sistemlere zararlı kod indirmek için kullanılan bir URL'dir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094891",
+      "ioc": "224bb9082d1d424cf1b052f8fa47de371c9273549f3678e5ad40ac09c7a5146a",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "confidence": 100,
+      "first_seen": "2026-12-13 20:26:35 UTC",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "macOS"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/883a36d6e230e42f93b4ff419379e27a637fbd4e44d336991cbf8fb1d7a3cbc0/",
+      "summary_tr": "macOS platformunu hedef alan ve hassas verileri çalan AMOS zararlısına ait çalıştırılabilir dosya hash değeridir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094892",
+      "ioc": "32f801e0161c103a8f47c0c017d127ba78beab58b10ad3f54a1a2621f2927f2a",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "confidence": 100,
+      "first_seen": "2026-12-13 20:26:35 UTC",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "macOS"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/9c307e484ff2675da7d744221f401dbb53b9a578b7979b22f1188cf494c96fc6/",
+      "summary_tr": "Kullanıcı verilerini hedef alan AMOS bilgi hırsızı zararlısının tespit edilen bir diğer dosya hash değeridir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094886",
+      "ioc": "galenabartizan.info",
+      "ioc_type": "domain",
+      "malware": "SmartApeSG",
+      "confidence": 100,
+      "first_seen": "2026-12-13 20:22:45 UTC",
+      "tags": [
+        "SmartApeSG"
+      ],
+      "reference": "",
+      "summary_tr": "SmartApeSG zararlısı ile iletişim kurmak için kullanılan şüpheli bir alan adıdır.",
+      "severity": "medium"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094884",
+      "ioc": "156.229.120.94:7061",
+      "ioc_type": "ip:port",
+      "malware": "Drifter",
+      "confidence": 100,
+      "first_seen": "2026-12-13 20:22:38 UTC",
+      "tags": [
+        "Android",
+        "botnet",
+        "DDoS",
+        "dongfeng",
+        "drifter"
+      ],
+      "reference": "https://github.com/deepfield/public-research/tree/main/drifter",
+      "summary_tr": "Android cihazları hedefleyen ve DDoS saldırılarında kullanılan Drifter botnet yapısına ait bir IP ve port adresidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094882",
+      "ioc": "https://galenabartizan.info/session/gateway-partial.js",
+      "ioc_type": "url",
+      "malware": "SmartApeSG",
+      "confidence": 100,
+      "first_seen": "2026-12-13 20:22:11 UTC",
+      "tags": [
+        "SmartApeSG"
+      ],
+      "reference": "",
+      "summary_tr": "SmartApeSG zararlısının ağ iletişiminde kullandığı zararlı bir betik URL'sidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094864",
+      "ioc": "www.wackychimp.com",
+      "ioc_type": "domain",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-13 20:19:29 UTC",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "reference": null,
+      "summary_tr": "StrelaStealer zararlısının veri sızdırma veya C2 iletişimi için kullandığı alan adıdır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094863",
+      "ioc": "23.27.28.147:1433",
+      "ioc_type": "ip:port",
+      "malware": "Cobalt Strike",
+      "confidence": 100,
+      "first_seen": "2026-12-13 20:05:07 UTC",
+      "tags": [
+        "CobaltStrike"
+      ],
+      "reference": null,
+      "summary_tr": "Saldırganların uzaktan erişim ve komuta kontrol için kullandığı Cobalt Strike framework'üne ait bir IP adresidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094861",
+      "ioc": "103.115.56.12:443",
+      "ioc_type": "ip:port",
+      "malware": "Cobalt Strike",
+      "confidence": 100,
+      "first_seen": "2026-12-13 20:05:06 UTC",
+      "tags": [
+        "CobaltStrike"
+      ],
+      "reference": null,
+      "summary_tr": "Cobalt Strike C2 sunucusuna ait olan ve zararlı ağ trafiğinde tespit edilen bir IP ve port adresidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094862",
+      "ioc": "5.182.86.96:3389",
+      "ioc_type": "ip:port",
+      "malware": "Havoc",
+      "confidence": 100,
+      "first_seen": "2026-12-13 20:05:06 UTC",
+      "tags": [
+        "Havoc"
+      ],
+      "reference": null,
+      "summary_tr": "Havoc C2 komuta kontrol çerçevesi ile ilişkilendirilmiş şüpheli bir uzak masaüstü bağlantı adresidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094860",
+      "ioc": "103.115.56.12:80",
+      "ioc_type": "ip:port",
+      "malware": "Cobalt Strike",
+      "confidence": 100,
+      "first_seen": "2026-12-13 20:05:05 UTC",
+      "tags": [
+        "CobaltStrike"
+      ],
+      "reference": null,
+      "summary_tr": "Cobalt Strike altyapısının bir parçası olan ve siber saldırılarda kullanılan C2 IP adresidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094858",
+      "ioc": "cummgngs.lol",
+      "ioc_type": "domain",
+      "malware": "KongTuke",
+      "confidence": 100,
+      "first_seen": "2026-12-13 19:53:19 UTC",
+      "tags": [
+        "Kongtuke"
+      ],
+      "reference": "",
+      "summary_tr": "KongTuke zararlısı veya kampanyası ile bağlantılı olduğu belirlenen bir alan adıdır.",
+      "severity": "medium"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094776",
+      "ioc": "wxjback.com",
+      "ioc_type": "domain",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-13 19:33:59 UTC",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "reference": null,
+      "summary_tr": "StrelaStealer zararlısının operasyonel faaliyetleri için kullandığı alan adlarından biridir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2094775",
+      "ioc": "1e28dbf80f3b282a8c585ebf8547450ed3274f9416eec81a574fa9800ceb3e65",
+      "ioc_type": "sha256_hash",
+      "malware": "AMOS",
+      "confidence": 100,
+      "first_seen": "2026-12-13 19:30:00 UTC",
+      "tags": [
+        "Amos",
+        "ClickFix",
+        "Foxveil",
+        "macOS"
+      ],
+      "reference": "https://bazaar.abuse.ch/sample/1e28dbf80f3b282a8c585ebf8547450ed3274f9416eec81a574fa9800ceb3e65/",
+      "summary_tr": "macOS sistemlerini hedef alan AMOS bilgi hırsızı zararlısına ait tespit edilen dosya hash değeridir.",
+      "severity": "high"
+    },
     {
       "source": "threatfox",
       "id": "threatfox-2091748",
@@ -2982,332 +3300,6 @@
       ],
       "reference": "https://bazaar.abuse.ch/sample/937e0b01afe0b72a92d8b5cd0284f057240e833d783f5efb1385f9f5a600c320/",
       "summary_tr": "macOS sistemlerinde zararlı faaliyetler yürüten AMOS bilgi hırsızının dosya hash değeridir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008278",
-      "ioc": "0764f18aba9a376088f7fd02ef3e7e2ccdee5ba36cddb93a9a474d68213d3908",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-11-01 12:50:18 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "macOS",
-        "willow"
-      ],
-      "reference": "https://hybrid-analysis.com/sample/0764f18aba9a376088f7fd02ef3e7e2ccdee5ba36cddb93a9a474d68213d3908",
-      "summary_tr": "macOS sistemleri hedef alan AMOS bilgi hirsizligi zararlisinin SHA256 hash degeridir. Hassas kullanici verilerini caldigi icin yuksek risk tasir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008277",
-      "ioc": "6c7a4f921bc6e4d42b33df8440c531ab8e30ba31287f1cfe551f3e00d3b70c36",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-11-01 12:49:14 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "macOS",
-        "quill"
-      ],
-      "reference": "https://hybrid-analysis.com/sample/6c7a4f921bc6e4d42b33df8440c531ab8e30ba31287f1cfe551f3e00d3b70c36",
-      "summary_tr": "macOS platformunu hedefleyen AMOS zararlisina ait bir dosya hash degeridir. Kimlik bilgilerini ve cuzdan verilerini sizdirmak icin kullanilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008276",
-      "ioc": "hiddentreasurelodge.co.ke",
-      "ioc_type": "domain",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "first_seen": "2026-11-01 12:46:27 UTC",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "reference": null,
-      "summary_tr": "StrelaStealer zararlisi tarafindan kullanilan zararli bir alan adidir. E-posta kimlik bilgilerini hedef aldigi icin onemli bir tehdittir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008107",
-      "ioc": "196.251.102.55:8080",
-      "ioc_type": "ip:port",
-      "malware": "Unknown RAT",
-      "confidence": 100,
-      "first_seen": "2026-11-01 12:44:35 UTC",
-      "tags": [
-        "Android",
-        "banker",
-        "Oblivion"
-      ],
-      "reference": "https://www.virustotal.com/gui/file/9c160a88cf282103553d5a55d8187cfc3b4a9d6dc5a27cfbf797893d658b3374",
-      "summary_tr": "Android bankacilik zararlisi ve RAT faaliyetlerinde kullanilan Supheli IP ve port adresidir. Mobil cihazlarda yetkisiz erisim saglar.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008108",
-      "ioc": "31.56.209.35:8080",
-      "ioc_type": "ip:port",
-      "malware": "Unknown RAT",
-      "confidence": 100,
-      "first_seen": "2026-11-01 12:44:35 UTC",
-      "tags": [
-        "Android",
-        "banker",
-        "Oblivion"
-      ],
-      "reference": "https://www.virustotal.com/gui/file/9c160a88cf282103553d5a55d8187cfc3b4a9d6dc5a27cfbf797893d658b3374",
-      "summary_tr": "Oblivion Android banker zararlisi ile iliskili bir komuta kontrol sunucusu IP ve portudur. Finansal verileri hedef alir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008245",
-      "ioc": "remimeen.nl",
-      "ioc_type": "domain",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "first_seen": "2026-11-01 12:43:08 UTC",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "reference": null,
-      "summary_tr": "StrelaStealer zararlisinin iletisim kurdugu tespit edilen zararli bir alan adidir. Hassas verilerin sizdirilmasinda rol oynar.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008244",
-      "ioc": "auk1vbv8.slavyera.com",
-      "ioc_type": "domain",
-      "malware": "ClearFake",
-      "confidence": 100,
-      "first_seen": "2026-11-01 12:42:05 UTC",
-      "tags": [
-        "ClearFake",
-        "mac-0x68dc",
-        "macOS"
-      ],
-      "reference": null,
-      "summary_tr": "macOS sistemleri hedefleyen ClearFake kampanyasiyla baglantili bir alan adidir. Kullanicilari sahte guncellemelerle kandirmak icin kullanilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008142",
-      "ioc": "kroezenbv.nl",
-      "ioc_type": "domain",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "first_seen": "2026-11-01 12:35:10 UTC",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "reference": null,
-      "summary_tr": "StrelaStealer zararlisi altyapisinin bir parcasi olan zararli alan adidir. E-posta istemcilerinden veri calinmasina olanak tanir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008140",
-      "ioc": "www.meysammazrae.com",
-      "ioc_type": "domain",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "first_seen": "2026-11-01 12:28:48 UTC",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "reference": null,
-      "summary_tr": "StrelaStealer operasyonlarinda kullanilan baska bir zararli alan adidir. Kritik oturum bilgilerini tehlikeye atar.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008106",
-      "ioc": "maxim-lysov.com",
-      "ioc_type": "domain",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "first_seen": "2026-11-01 12:06:48 UTC",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "reference": null,
-      "summary_tr": "StrelaStealer zararlisinin ag baglantisi kurdugu tespit edilen bir alan adidir. Kurumsal aglar icin risk olusturur.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008105",
-      "ioc": "43.167.223.40:8085",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-11-01 12:05:06 UTC",
-      "tags": [
-        "Vshell"
-      ],
-      "reference": null,
-      "summary_tr": "VShell zararlisi tarafindan kullanilan uzak erisim IP ve port adresidir. Sistemlerde yetkisiz komut calistirilmasina izin verir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008103",
-      "ioc": "210.87.110.249:8084",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-11-01 12:05:05 UTC",
-      "tags": [
-        "Vshell"
-      ],
-      "reference": null,
-      "summary_tr": "VShell altyapisiyla iliskili supheli bir ag uc noktasidir. Ag guvenligini tehdit eden bir komuta kontrol bilesenidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008104",
-      "ioc": "42.193.138.26:18087",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-11-01 12:05:05 UTC",
-      "tags": [
-        "Vshell"
-      ],
-      "reference": null,
-      "summary_tr": "VShell zararlisina ait komuta kontrol trafiginin gecis yaptigi bir IP ve portdur. Kritik seviyede tehdit barindirir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008102",
-      "ioc": "43.136.92.170:50389",
-      "ioc_type": "ip:port",
-      "malware": "Cobalt Strike",
-      "confidence": 100,
-      "first_seen": "2026-11-01 12:05:04 UTC",
-      "tags": [
-        "CobaltStrike"
-      ],
-      "reference": null,
-      "summary_tr": "Sizma testleri ve saldirilarda sikca kullanilan Cobalt Strike aracina ait bir IP ve port adresidir. Ag ici yayilim icin kritik risk tasir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008080",
-      "ioc": "jujupuluz.icu",
-      "ioc_type": "domain",
-      "malware": "Unknown malware",
-      "confidence": 100,
-      "first_seen": "2026-11-01 11:48:31 UTC",
-      "tags": [
-        "NightshadeC2"
-      ],
-      "reference": "https://bazaar.abuse.ch/sample/925a9d35a32e1a6a1ce1ae4b9ff09e289184d4d925d700752c99f15ab04296dd/",
-      "summary_tr": "NightshadeC2 altyapisiyla iliskili oldugu bilinen zararli bir alan adidir. Uzaktan yonetim amacli kullanilmaktadir.",
-      "severity": "medium"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008078",
-      "ioc": "mcbglobalconsulting.com",
-      "ioc_type": "domain",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "first_seen": "2026-11-01 11:46:14 UTC",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "reference": null,
-      "summary_tr": "StrelaStealer zararlisinin veri iletmek icin kullandigi alan adlarindan biridir. Hassas bilgi sizintisina yol acabilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008073",
-      "ioc": "loja.claudineroberto.com.br",
-      "ioc_type": "domain",
-      "malware": "StrelaStealer",
-      "confidence": 100,
-      "first_seen": "2026-11-01 11:34:23 UTC",
-      "tags": [
-        "StrelaStealer"
-      ],
-      "reference": null,
-      "summary_tr": "StrelaStealer operasyonlariyla baglantili olan zararli alan adidir. Kimlik avive calinti veri faaliyetlerinde rol alir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008037",
-      "ioc": "30fae1e602635e86b683323045b9eeed1378fe0703ddede7d25397ebcb783160",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-11-01 11:33:16 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "macOS",
-        "quill"
-      ],
-      "reference": "https://hybrid-analysis.com/sample/30fae1e602635e86b683323045b9eeed1378fe0703ddede7d25397ebcb783160",
-      "summary_tr": "macOS platformunu hedefleyen AMOS bilgi hirsizinin SHA256 hash degeridir. Guvenlik duvarlarini asmak icin cesitli teknikler kullanir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008036",
-      "ioc": "dc7726e4d33a84c77cd54b4f2451526bedbdd912081f1dcf2fde97cea666c54b",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-11-01 11:31:30 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "forge",
-        "Foxveil",
-        "macOS"
-      ],
-      "reference": "https://hybrid-analysis.com/sample/dc7726e4d33a84c77cd54b4f2451526bedbdd912081f1dcf2fde97cea666c54b",
-      "summary_tr": "AMOS zararlisina ait baska bir macOS odakli dosya hash degeridir. Kullanici verilerini hedef alan zararli bir yazilim bilesenidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2008035",
-      "ioc": "71a6894ded805fe72b4dece08079454dcb97077b31be433d6b5ab30eee7e9958",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-11-01 11:30:27 UTC",
-      "tags": [
-        "Amos",
-        "boost",
-        "ClickFix",
-        "Foxveil",
-        "macOS"
-      ],
-      "reference": "https://hybrid-analysis.com/sample/71a6894ded805fe72b4dece08079454dcb97077b31be433d6b5ab30eee7e9958",
-      "summary_tr": "ClickFix ve Foxveil etiketleriyle bilinen AMOS zararlisina ait hash degeridir. Sistem guvenligini dogrudan tehdit eder.",
       "severity": "high"
     }
   ]
