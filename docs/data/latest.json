@@ -1,6 +1,266 @@
 {
-  "updated_at": "2026-12-13T21:03:29.563473+00:00",
+  "updated_at": "2026-12-17T12:36:25.870648+00:00",
   "items": [
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102726",
+      "ioc": "backdoor.hi88z2.com",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:36:00 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "Bu alan adi, sistemlere uzaktan erisim saglayan AsyncRAT zararlisi tarafindan Komuta ve Kontrol (C2) amaciyla kullanilmaktadir. Ag trafiginde engellenmesi, olasi veri sizintilarini ve yetkisiz erisimi onlemek icin kritik önem tasir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102725",
+      "ioc": "www.88inet.com",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:58 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "AsyncRAT zararlisinin iletisim kurdugu bir C2 alan adidir. Bulasik cihazlarin saldirganla baglanti kurmasini sagladigindan ag guvenligi icin yuksek risk olusturur.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102724",
+      "ioc": "m88.zip",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:57 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "AsyncRAT zararlisi ile iliskilendirilen bu alan adi, kotu amacli yazilim dagitimi veya C2 trafigi icin kullanilmaktadir. Ag guvenlik duvarlarinda engellenmesi gereklidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102723",
+      "ioc": "88i.sx",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:56 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "AsyncRAT zararlisinin altyapisinin bir parcasi olan bu domain, bulasmis sistemlerin komuta merkezine veri gondermesini saglar. Acil olarak engellenmelidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102722",
+      "ioc": "88i.ooo",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:55 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "AsyncRAT operasyonlarinda kullanilan bir komuta ve kontrol sunucusu alan adidir. Kurum aginda erisiminin engellenmesi sistem guvenligi acisindan hayati onem tasir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102721",
+      "ioc": "www.m.268betcup.com",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:54 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "AsyncRAT zararlisinin ag aktivitesi gosterdigi tespit edilen bir domaindir. SIZINTI ve yetkisiz yonetim riskine karsi karantina altina alinmalidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102720",
+      "ioc": "c2.m.268betcup.com",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:53 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "Dogrudan AsyncRAT C2 sunucusu olarak islev goren bu alan adi, zararli yazilimin hedef sistemleri kontrol etmesine olanak tanir. Yuksek riskli IOC olarak degerlendirilmelidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102719",
+      "ioc": "backdoor.m.268betcup.com",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:52 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "AsyncRAT bulasiklarinin arka kapi baglantilari kurmak icin kullandigi bir domaindir. Ag izleme sistemlerinde alarm uretmeli ve engellenmelidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102718",
+      "ioc": "go999vip.com",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:51 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "AsyncRAT zararlisinin agdaki komuta merkezlerinden birine yonlendirme yapan alan adidir. Sistem guvenligi icin ciddi tehdit olusturur.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102717",
+      "ioc": "hoiquantv115.cc",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:50 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "AsyncRAT operasyonlariyla baglantili olan bu domain, zararli yazilimin dis dunya ile iletisim kurmasini saglar. Ag trafiginde engellenmelidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102716",
+      "ioc": "ok8386-bet.com",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:48 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "AsyncRAT zararlisi tarafindan kullanilan bir C2 altyapisi domainidir. Bulasik makinelerin saldirganlarca yonetilmesini saglar.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102715",
+      "ioc": "xoilac-bongda.online",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:47 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "AsyncRAT ile iliskili bu alan adi, kotu amacli ag trafigine ev sahipligi yapmaktadir. Guvenlik duvarlarinda engellenmesi zorunludur.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102714",
+      "ioc": "ok9com.org",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:46 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "AsyncRAT zararlisinin komuta ve kontrol faaliyetleri icin kullandigi tespit edilen bir domaindir. Yuksek seviyede tehdit barindirir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102713",
+      "ioc": "c168v.online",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:45 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "AsyncRAT operasyonlarinin bir parcasi olan bu alan adi, zararli yazilim iletisimini destekler. Acil engelleme gerektirir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102712",
+      "ioc": "www.vnd88.ae.org",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:44 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "AsyncRAT zararlisinin ag uzerinden veri alisverisi yaptigi C2 domainlerinden biridir. Sistem guvenligini tehdit eder.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102711",
+      "ioc": "c2.vnd88.ae.org",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:43 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "AsyncRAT komuta ve kontrol sunucusu olarak yapilandirilmis bir alan adidir. Bulasik sistemlerin izlenmesi ve engellenmesi gerekir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102710",
+      "ioc": "api.vnd88.ae.org",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:42 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "AsyncRAT zararlisinin API istekleri ve C2 haberlesmesi icin kullandigi bir domaindir. Yuksek risk kategorisindedir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102709",
+      "ioc": "f8bet-vip1.online",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:41 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "AsyncRAT operasyonlarinda kullanilan kotu amacli bir alan adidir. Ag guvenligi icin potansiyel tehlike arz eder.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102708",
+      "ioc": "alo789link.online",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:39 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "AsyncRAT zararlisinin baglanti kurmaya calistigi bir C2 altyapisi domainidir. Erken tespit ile engellenmesi hayati onem tasir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2102707",
+      "ioc": "malware.nettruyen.us.com",
+      "ioc_type": "domain",
+      "malware": "AsyncRAT",
+      "confidence": 100,
+      "first_seen": "2026-12-17 12:35:38 UTC",
+      "tags": [],
+      "reference": null,
+      "summary_tr": "AsyncRAT zararlisi ile dogrudan iliskili olan bu domain, kotu amacli faaliyetler icin kullanilmaktadir. Ag seviyesinde engellenmelidir.",
+      "severity": "high"
+    },
     {
       "source": "threatfox",
       "id": "threatfox-2094913",
@@ -2948,358 +3208,6 @@
       ],
       "reference": null,
       "summary_tr": "Vidar bilgi hırsızı (infostealer) zararlısının veri sızdırmak ve C2 iletişimi kurmak için kullandığı alan adıdır. Hassas verilerin çalınmasına yol açabilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2013009",
-      "ioc": "https://z.aldoku77.org/m4/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:45:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar bilgi hırsızlığı zararlısı ile ilişkili bir zararlı URL'dir. Hassas kullanıcı verilerini çalmak için kullanılır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2013008",
-      "ioc": "trustchecknes.com",
-      "ioc_type": "domain",
-      "malware": "IClickFix",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:45:17 UTC",
-      "tags": [
-        "ClickFix"
-      ],
-      "reference": null,
-      "summary_tr": "ClickFix kampanyalarında kullanılan şüpheli bir alan adıdır. Kimlik avı ve zararlı yazılım dağıtımı için kritik önem taşır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2013007",
-      "ioc": "https://z.aldoku77.org/p/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:40:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar zararlısının komuta ve kontrol (C2) iletişiminde kullandığı tespit edilen bir URL'dir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2013006",
-      "ioc": "https://z.aldoku77.org/zhr/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:35:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar bilgi hırsızının veri sızdırma veya indirme faaliyetleri için kullandığı zararlı bir bağlantıdır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2013005",
-      "ioc": "238c712daa9780107c590a4b3b73f3e64264c2154dcff794e6a0cb27f2061867",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:32:04 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "forge",
-        "Foxveil",
-        "macOS"
-      ],
-      "reference": "https://bazaar.abuse.ch/sample/1dffdfbda8c09dd397b1d65ef019202c1dd12c1b172a6f90e1f45918f3a9a4b7/",
-      "summary_tr": "macOS sistemlerini hedef alan AMOS bilgi hırsızlığı zararlısına ait SHA-256 hash değeridir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2013004",
-      "ioc": "02fce1003e998f4311d03c223a62e0c821cc3e6fa2d769c02e7573d91692628c",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:31:02 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "macOS",
-        "willow"
-      ],
-      "reference": "https://bazaar.abuse.ch/sample/85733cc2d4fc2697579777f402c154603fd6576921698ed601bd636420329fe4/",
-      "summary_tr": "macOS platformunu hedefleyen AMOS zararlısının tespiti için kullanılan dosya hash değeridir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2013003",
-      "ioc": "https://z.aldoku77.org/bns/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:30:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar zararlısı alt yapılarıyla bağlantılı olan ve kimlik bilgilerini hedef alan zararlı bir URL'dir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2013002",
-      "ioc": "226049d9e0f2919e9dd9f26f71a2761edb9a00a939d798274f59173b9745e926",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:30:00 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "macOS",
-        "quill"
-      ],
-      "reference": "https://bazaar.abuse.ch/sample/fbb6171ee8310129b57960d68b3478d4a803b1f0b6152d36a30763a49a0d85fa/",
-      "summary_tr": "macOS kullanıcılarının hassas verilerini çalmak amacıyla tasarlanmış AMOS zararlısının dosya hash değeridir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2013000",
-      "ioc": "https://z.aldoku77.org/zd/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:25:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar zararlısının faaliyetlerinde aktif olarak kullanılan zararlı bir web adresidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2012999",
-      "ioc": "07b1601f26b23d6e3700d8021cf238a213576769b336cb05a16e764bf1dd867c",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:25:06 UTC",
-      "tags": [
-        "Amos",
-        "boost",
-        "ClickFix",
-        "Foxveil",
-        "macOS"
-      ],
-      "reference": "https://bazaar.abuse.ch/sample/08a5355940f391f82b95b87e76fabe60bb10ba4ca8627748917becfcd457a404/",
-      "summary_tr": "macOS ortamlarında bilgi hırsızlığı yapmak üzere derlenmiş AMOS zararlısına ait hash değeridir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2012998",
-      "ioc": "f9bf4df68e1a4127a8403e9caf760ebd99001014e1c785c3f579e6a984174f4e",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:24:03 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "macOS",
-        "stratos"
-      ],
-      "reference": "https://bazaar.abuse.ch/sample/9f633733db4d5c8d085beb28c3ec145a7e0d0af6ea29f1092d410e3bbe833ac1/",
-      "summary_tr": "macOS sistemleri tehlikeye atan AMOS zararlısının tespiti için kritik önem taşıyan bir dosyadır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2012997",
-      "ioc": "ec25e3696c7b7fb125d21228e1e343e2c07af1b198705e86b44c1eb90737f7a0",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:23:00 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "grove",
-        "macOS"
-      ],
-      "reference": "https://bazaar.abuse.ch/sample/48b170f32c51d94fa7d9d2040b753500e8e3e23c934e3b900cad733b33687bc0/",
-      "summary_tr": "macOS cihazları hedef alan AMOS bilgi hırsızlığı yazılımının zararlı dosya hash değeridir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2012996",
-      "ioc": "4521900eacb3d0abadf0019a5d302a22389b0018c0e3cd0fc540a8f25d0cc372",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:21:58 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "frame97",
-        "macOS"
-      ],
-      "reference": "https://bazaar.abuse.ch/sample/c809ce0c610166d7cc7f0c7e91f0e7ce3a89b34c511db649e885e1547e0a21fc/",
-      "summary_tr": "macOS kullanıcılarının verilerini hedefleyen AMOS zararlısına ait bir dosya tanımlayıcısıdır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2012995",
-      "ioc": "6e86f8db74fcd187c1656478df791e5365497821c29d2341de8f84a6ddce23c5",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:20:55 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "frame",
-        "macOS"
-      ],
-      "reference": "https://bazaar.abuse.ch/sample/910e33613d9ed72442909f57564d8aba029b77422b1c3138deadb8732d882d4a/",
-      "summary_tr": "macOS platformunda çalışan AMOS bilgi hırsızlığı zararlısının tespit hash değeridir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2012994",
-      "ioc": "96.62.250.235:443",
-      "ioc_type": "ip:port",
-      "malware": "Jackskid",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:20:51 UTC",
-      "tags": [
-        "botnet",
-        "DDoS",
-        "Jackskid",
-        "Mirai",
-        "rctea"
-      ],
-      "reference": "https://github.com/deepfield/public-research/tree/main/jackskid",
-      "summary_tr": "DDoS saldırıları ve botnet faaliyetleri için kullanılan Jackskid/Mirai varyantına ait zararlı IP ve port adresidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2012993",
-      "ioc": "https://z.aldoku77.org/w/",
-      "ioc_type": "url",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:20:48 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar bilgi hırsızlığı zararlısının iletişim kurduğu tespit edilen zararlı bir URL'dir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2012992",
-      "ioc": "8358a41b522e43fc2f6d2684c78d1988b13ea68826e0ae33b12148e9fb3e27ab",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:19:52 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "macOS",
-        "nova"
-      ],
-      "reference": "https://bazaar.abuse.ch/sample/bd4fb920575b7fa5f2b856cc49af0e6f55f0062dc67bb378aa4cb36760118c3e/",
-      "summary_tr": "macOS sistemlerinde kimlik bilgisi ve veri hırsızlığı yapan AMOS zararlısının dosya hash değeridir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2012991",
-      "ioc": "7ec20fc0d4504e635b17bb66741ac7c0a9e6d214089e33b5562c651fcdd310e9",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:18:49 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "macOS",
-        "nuyar"
-      ],
-      "reference": "https://bazaar.abuse.ch/sample/46bcabf552548de2f2fb4f4c3781d10aa2cd8e3699be5b5616a6c4df1039f981/",
-      "summary_tr": "macOS platformunu hedef alan AMOS zararlısının tespiti için kullanılan imza değeridir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2012986",
-      "ioc": "f4319fce6be0dc3af12a8fce39b1917750404425eb77ca4bc4dd2f407353ecc1",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:17:47 UTC",
-      "tags": [
-        "Amos",
-        "ClickFix",
-        "Foxveil",
-        "haven",
-        "macOS"
-      ],
-      "reference": "https://bazaar.abuse.ch/sample/ae6a965e363eb206757d4b00741e2b7c0937f1efbb256df9007177421ded6962/",
-      "summary_tr": "macOS kullanıcılarını hedefleyen AMOS bilgi hırsızlığı yazılımına ait SHA-256 hash değeridir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2012983",
-      "ioc": "7ed5b7c35bf157b3eee0bb64fea221b93231162d7cb228df3485f60b6774e714",
-      "ioc_type": "sha256_hash",
-      "malware": "AMOS",
-      "confidence": 100,
-      "first_seen": "2026-11-03 13:16:44 UTC",
-      "tags": [
-        "Amos",
-        "chant",
-        "ClickFix",
-        "Foxveil",
-        "macOS"
-      ],
-      "reference": "https://bazaar.abuse.ch/sample/937e0b01afe0b72a92d8b5cd0284f057240e833d783f5efb1385f9f5a600c320/",
-      "summary_tr": "macOS sistemlerinde zararlı faaliyetler yürüten AMOS bilgi hırsızının dosya hash değeridir.",
       "severity": "high"
     }
   ]
