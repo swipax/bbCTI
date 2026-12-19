@@ -1,6 +1,363 @@
 {
-  "updated_at": "2026-12-17T12:36:25.870648+00:00",
+  "updated_at": "2026-12-19T11:39:05.389345+00:00",
   "items": [
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110327",
+      "ioc": "openminddrums.ca",
+      "ioc_type": "domain",
+      "malware": "StrelaStealer",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:35:01 UTC",
+      "tags": [
+        "StrelaStealer"
+      ],
+      "reference": null,
+      "summary_tr": "StrelaStealer zararlısı ile ilişkili bir alan adıdır. Hassas verileri ve e-posta kimlik bilgilerini çaldığı için yüksek risk taşır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110323",
+      "ioc": "4c61e074fda003624e5435528a27d45112b7ad1409cbb5879a0aee87bed95436",
+      "ioc_type": "sha256_hash",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:29:29 UTC",
+      "tags": [
+        "etherhiding",
+        "infostealer",
+        "minecraft",
+        "SilentNet"
+      ],
+      "reference": "",
+      "summary_tr": "Minecraft ve Etherhiding kampanyalarıyla bağlantılı bilinmeyen bir bilgi hırsızı (infostealer) yazılımının SHA256 özet değeridir. Sistem güvenliği için yüksek risk oluşturur.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110321",
+      "ioc": "skyblockop.site",
+      "ioc_type": "domain",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:28:03 UTC",
+      "tags": [
+        "infostealer",
+        "minecraft",
+        "SilentNet"
+      ],
+      "reference": "",
+      "summary_tr": "Minecraft oyuncularını hedef alan ve hassas bilgileri çalmak için kullanılan zararlı bir alan adıdır. Kullanıcı verilerini tehlikeye attığı için yüksek risklidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110317",
+      "ioc": "3f2620d15075db3b7e0e07afadb72c11b4d645c19d268a162a87fbe63b674f0c",
+      "ioc_type": "sha256_hash",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:22:28 UTC",
+      "tags": [
+        "etherhiding",
+        "infostealer",
+        "jar",
+        "minecraft",
+        "skyblock"
+      ],
+      "reference": "",
+      "summary_tr": "Minecraft Skyblock temalı saldırılarda kullanılan zararlı bir Java dosyasına ait hash değeridir. Bilgi hırsızlığı amaçlı olduğundan yüksek risk taşır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110318",
+      "ioc": "df2af0fefc7b41afa833dbbf39250e7289a4f0b8fc3bb93eff9d1a9349c3dfd4",
+      "ioc_type": "sha256_hash",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:22:28 UTC",
+      "tags": [
+        "etherhiding",
+        "infostealer",
+        "jar",
+        "minecraft",
+        "skyblock"
+      ],
+      "reference": "",
+      "summary_tr": "Etherhiding altyapısını kullanan ve Minecraft eklentileri aracılığıyla yayılan bilgi hırsızı zararlısının hash değeridir. Yüksek risk barındırır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110319",
+      "ioc": "7b0bbdaa570f085655c4e9bd893210bd8b6350a7858d6ebb8b80ad7f2b38e0dd",
+      "ioc_type": "sha256_hash",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:22:28 UTC",
+      "tags": [
+        "etherhiding",
+        "infostealer",
+        "jar",
+        "minecraft",
+        "skyblock"
+      ],
+      "reference": "",
+      "summary_tr": "Kullanıcıların hassas bilgilerini hedef alan Minecraft odaklı zararlı yazılımın dosya hash değeridir. Güvenlik açısından yüksek risk arz eder.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110315",
+      "ioc": "funnymap.org",
+      "ioc_type": "domain",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:21:04 UTC",
+      "tags": [
+        "infostealer",
+        "minecraft",
+        "skyblock"
+      ],
+      "reference": "",
+      "summary_tr": "Minecraft Skyblock oyuncularını hedefleyen bilgi hırsızı zararlısının iletişim kurduğu alan adıdır. Yüksek risk seviyesindedir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110310",
+      "ioc": "ee63bad9e53e5621d45b231699f3d381835fb038a6beca77b36f10f715666bdf",
+      "ioc_type": "sha256_hash",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:16:00 UTC",
+      "tags": [
+        "etherhiding",
+        "infostealer",
+        "jar",
+        "minecraft",
+        "skyblock"
+      ],
+      "reference": "",
+      "summary_tr": "Zararlı Java tabanlı infostealer kampanyasının bir parçası olan dosyanın hash değeridir. Hassas verileri hedef aldığı için yüksek risklidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110311",
+      "ioc": "2fd139eef64ae963f10211585910a932e0ee15a55d999715cec1724b2ecf0878",
+      "ioc_type": "sha256_hash",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:16:00 UTC",
+      "tags": [
+        "etherhiding",
+        "infostealer",
+        "jar",
+        "minecraft",
+        "skyblock"
+      ],
+      "reference": "",
+      "summary_tr": "Minecraft topluluklarını hedef alan bilgi hırsızı yazılımının SHA256 özetidir. Sistem ve veri güvenliği için yüksek risk oluşturur.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110312",
+      "ioc": "053823ad6dfda5573a344468ae59e4992c38a5af4d0725faa55a38af7e22a1c3",
+      "ioc_type": "sha256_hash",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:16:00 UTC",
+      "tags": [
+        "etherhiding",
+        "infostealer",
+        "jar",
+        "minecraft",
+        "skyblock"
+      ],
+      "reference": "",
+      "summary_tr": "Etherhiding yöntemiyle gizlenen ve bilgi çalma yeteneğine sahip zararlı dosyanın hash değeridir. Yüksek risk seviyesindedir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110309",
+      "ioc": "odinmod.net",
+      "ioc_type": "domain",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:15:04 UTC",
+      "tags": [
+        "infostealer",
+        "minecraft",
+        "skyblock"
+      ],
+      "reference": "",
+      "summary_tr": "Minecraft modları üzerinden yayılan bilgi hırsızı zararlısının kullandığı alan adıdır. Kullanıcı bilgilerini tehdit ettiği için yüksek risklidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110305",
+      "ioc": "497699567a421f64d09cc08086df6f123a2fab0f03367b97b1d7c6d4e8b4825c",
+      "ioc_type": "sha256_hash",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:11:06 UTC",
+      "tags": [
+        "etherhiding",
+        "infostealer",
+        "jar",
+        "minecraft",
+        "skyblock"
+      ],
+      "reference": "",
+      "summary_tr": "Skyblock ve Minecraft kullanıcılarını hedefleyen zararlı yazılım bileşenine ait hash değeridir. Yüksek risk taşır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110306",
+      "ioc": "6813eea9f1250eccd0ccbf8f9d57688cd763ecefc08faaf5dcba6b00d494c6a9",
+      "ioc_type": "sha256_hash",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:11:06 UTC",
+      "tags": [
+        "etherhiding",
+        "infostealer",
+        "jar",
+        "minecraft",
+        "skyblock"
+      ],
+      "reference": "",
+      "summary_tr": "Bilgi hırsızlığı amaçlı zararlı Java arşiv dosyasına ait SHA256 hash değeridir. Güvenlik açısından yüksek risk oluşturur.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110303",
+      "ioc": "i.orkay.org",
+      "ioc_type": "domain",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:10:34 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Vidar bilgi hırsızı zararlısının iletişim ve veri sızıntısı için kullandığı alan adıdır. Kritik düzeyde yüksek risk taşır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110301",
+      "ioc": "skyblockautoslayer.com",
+      "ioc_type": "domain",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:10:12 UTC",
+      "tags": [
+        "infostealer",
+        "minecraft",
+        "skyblock"
+      ],
+      "reference": "",
+      "summary_tr": "Minecraft Skyblock oyuncularını kandırmak için kullanılan zararlı odaklı bir alan adıdır. Bilgi hırsızlığı nedeniyle yüksek risklidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110298",
+      "ioc": "knnhqo8v.enbank.net",
+      "ioc_type": "domain",
+      "malware": "ClearFake",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:07:42 UTC",
+      "tags": [
+        "ClearFake",
+        "mac-0x68dc",
+        "macOS"
+      ],
+      "reference": null,
+      "summary_tr": "macOS kullanıcılarını hedefleyen ClearFake kampanyasıyla ilişkili zararlı alan adıdır. Sistem güvenliği için yüksek risk oluşturur.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110297",
+      "ioc": "uc.blctoto.org",
+      "ioc_type": "domain",
+      "malware": "Vidar",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:05:34 UTC",
+      "tags": [
+        "Vidar"
+      ],
+      "reference": null,
+      "summary_tr": "Vidar infostealer zararlısının komuta kontrol veya veri aktarım faaliyetlerinde kullandığı alan adıdır. Yüksek risklidir.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110293",
+      "ioc": "4178462cba0e6ecd95e5167d6742cc11061823e6cc91778cbd4a3374875744c5",
+      "ioc_type": "sha256_hash",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:00:37 UTC",
+      "tags": [
+        "etherhiding",
+        "infostealer",
+        "jar",
+        "minecraft",
+        "skyblock"
+      ],
+      "reference": "",
+      "summary_tr": "Minecraft Skyblock kampanyalarında kullanılan bilgi hırsızı zararlısının dosya hash değeridir. Yüksek risk arz eder.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110294",
+      "ioc": "84ab75e0ab8b77c49ade3a93a8aa2ad2fc225bcc531015abf7973a7cd72435cb",
+      "ioc_type": "sha256_hash",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:00:37 UTC",
+      "tags": [
+        "etherhiding",
+        "infostealer",
+        "jar",
+        "minecraft",
+        "skyblock"
+      ],
+      "reference": "",
+      "summary_tr": "Hassas kullanıcı verilerini hedefleyen zararlı yazılıma ait SHA256 özet değeridir. Güvenlik açısından yüksek risk taşır.",
+      "severity": "high"
+    },
+    {
+      "source": "threatfox",
+      "id": "threatfox-2110295",
+      "ioc": "c32580c7c849305c2401f1b7fd343a27b9bc4516375dde8377369216ab0b860b",
+      "ioc_type": "sha256_hash",
+      "malware": "Unknown Stealer",
+      "confidence": 100,
+      "first_seen": "2026-12-19 11:00:37 UTC",
+      "tags": [
+        "etherhiding",
+        "infostealer",
+        "jar",
+        "minecraft",
+        "skyblock"
+      ],
+      "reference": "",
+      "summary_tr": "Etherhiding altyapısıyla dağıtılan zararlı yazılım bileşeninin hash değeridir. Bilgi hırsızlığı nedeniyle yüksek risklidir.",
+      "severity": "high"
+    },
     {
       "source": "threatfox",
       "id": "threatfox-2102726",
@@ -2879,335 +3236,6 @@
       ],
       "reference": null,
       "summary_tr": "macOS kullanıcılarını hedefleyen ClearFake zararlısının operasyonel alan adlarından biridir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2056122",
-      "ioc": "8.140.227.156:8089",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-11-27 16:05:07 UTC",
-      "tags": [
-        "Vshell"
-      ],
-      "reference": null,
-      "summary_tr": "VShell zararlısı ile ilişkili bir IP ve port adresidir. Sistemlere yetkisiz erişim sağlamak amacıyla komuta kontrol (C2) trafiğinde kullanılabilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2056120",
-      "ioc": "182.16.98.92:80",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-11-27 16:05:05 UTC",
-      "tags": [
-        "Vshell"
-      ],
-      "reference": null,
-      "summary_tr": "VShell zararlısının iletişim kurduğu zararlı bir uç nokta adresidir. Ağ güvenliği için engellenmesi kritik önem taşır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2056121",
-      "ioc": "182.16.98.93:80",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-11-27 16:05:05 UTC",
-      "tags": [
-        "Vshell"
-      ],
-      "reference": null,
-      "summary_tr": "VShell zararlısı faaliyetlerinde kullanılan şüpheli bir ağ adresidir. Yetkisiz veri sızıntısı veya uzaktan yönetim için kullanılabilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2056067",
-      "ioc": "103.163.214.228:2083",
-      "ioc_type": "ip:port",
-      "malware": "Jackskid",
-      "confidence": 100,
-      "first_seen": "2026-11-27 15:13:21 UTC",
-      "tags": [
-        "botnet",
-        "DDoS",
-        "Jackskid",
-        "Mirai",
-        "rctea"
-      ],
-      "reference": "https://github.com/deepfield/public-research/tree/main/jackskid",
-      "summary_tr": "Jackskid ve Mirai botnet ailesine ait, DDoS saldırılarında kullanılan bir C2 adresidir. Büyük çaplı hizmet engelleme saldırılarına sebep olabilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2056068",
-      "ioc": "103.163.214.229:2052",
-      "ioc_type": "ip:port",
-      "malware": "Jackskid",
-      "confidence": 100,
-      "first_seen": "2026-11-27 15:13:21 UTC",
-      "tags": [
-        "botnet",
-        "DDoS",
-        "Jackskid",
-        "Mirai",
-        "rctea"
-      ],
-      "reference": "https://github.com/deepfield/public-research/tree/main/jackskid",
-      "summary_tr": "Mirai türevi Jackskid botnet altyapısının bir parçası olan zararlı IP adresidir. Ağ kaynaklarını hedef alan saldırılarda rol oynar.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2056069",
-      "ioc": "103.163.214.232:2082",
-      "ioc_type": "ip:port",
-      "malware": "Jackskid",
-      "confidence": 100,
-      "first_seen": "2026-11-27 15:13:21 UTC",
-      "tags": [
-        "botnet",
-        "DDoS",
-        "Jackskid",
-        "Mirai",
-        "rctea"
-      ],
-      "reference": "https://github.com/deepfield/public-research/tree/main/jackskid",
-      "summary_tr": "Jackskid botnet operasyonları ile ilişkilendirilen ve DDoS saldırılarında kullanılan bir uç noktadır. Organizasyonlar için yüksek risk arz eder.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2056066",
-      "ioc": "182.16.98.87:8080",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-11-27 15:05:08 UTC",
-      "tags": [
-        "Vshell"
-      ],
-      "reference": null,
-      "summary_tr": "VShell zararlısının ağ içi hareket ve iletişim için kullandığı bir IP:port göstergesidir. Tehdit tespiti için engellenmelidir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2056064",
-      "ioc": "130.94.47.223:8808",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-11-27 15:05:07 UTC",
-      "tags": [
-        "Vshell"
-      ],
-      "reference": null,
-      "summary_tr": "VShell zararlı yazılımının operasyonel faaliyetleri için ağ bağlantısı kurduğu tespit edilmiştir. Kritik bir güvenlik tehdididir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2056065",
-      "ioc": "182.16.98.82:8080",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-11-27 15:05:07 UTC",
-      "tags": [
-        "Vshell"
-      ],
-      "reference": null,
-      "summary_tr": "VShell yazılımının komuta kontrol sunucularından biriyle iletişim kurmasını sağlayan şüpheli bir uç noktadır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2056062",
-      "ioc": "38.54.88.20:60000",
-      "ioc_type": "ip:port",
-      "malware": "Unknown malware",
-      "confidence": 100,
-      "first_seen": "2026-11-27 15:05:06 UTC",
-      "tags": [
-        "Viper"
-      ],
-      "reference": null,
-      "summary_tr": "Viper zararlısı ile ilişkili olduğu bilinen şüpheli bir ağ adresidir. Sistem güvenliğini tehlikeye atabilecek zararlı trafik üretebilir.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2056063",
-      "ioc": "102.204.223.218:33061",
-      "ioc_type": "ip:port",
-      "malware": "VShell",
-      "confidence": 100,
-      "first_seen": "2026-11-27 15:05:06 UTC",
-      "tags": [
-        "Vshell"
-      ],
-      "reference": null,
-      "summary_tr": "VShell zararlısına ait bu ağ göstergesi, saldırganların hedef sistemlerle bağlantı kurmasını sağlar.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2056061",
-      "ioc": "ejms62eb.aafilambera.org",
-      "ioc_type": "domain",
-      "malware": "ClearFake",
-      "confidence": 100,
-      "first_seen": "2026-11-27 14:30:13 UTC",
-      "tags": [
-        "ClearFake",
-        "mac-0xa07e",
-        "macOS"
-      ],
-      "reference": null,
-      "summary_tr": "macOS kullanıcılarını hedefleyen ClearFake kampanyasıyla ilişkili zararlı bir alan adıdır. Sahte güncellemeler yoluyla zararlı yazılım yayar.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2055901",
-      "ioc": "wonuxr8h.aafikebonsari.org",
-      "ioc_type": "domain",
-      "malware": "ClearFake",
-      "confidence": 100,
-      "first_seen": "2026-11-27 14:25:55 UTC",
-      "tags": [
-        "ClearFake",
-        "mac-0x0f14",
-        "macOS"
-      ],
-      "reference": null,
-      "summary_tr": "ClearFake sosyal mühendislik kampanyasında kullanılan ve macOS sistemleri hedef alan bir alan adıdır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2055900",
-      "ioc": "o4f0lkmz.aafikarimun.org",
-      "ioc_type": "domain",
-      "malware": "ClearFake",
-      "confidence": 100,
-      "first_seen": "2026-11-27 14:25:39 UTC",
-      "tags": [
-        "ClearFake",
-        "mac-0xdcf2",
-        "macOS"
-      ],
-      "reference": null,
-      "summary_tr": "ClearFake zararlı yazılım dağıtım altyapısının bir parçası olan şüpheli bir alan adıdır. Tarayıcı tabanlı saldırılarda kullanılır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2055899",
-      "ioc": "aafilambera.org",
-      "ioc_type": "domain",
-      "malware": "ClearFake",
-      "confidence": 100,
-      "first_seen": "2026-11-27 14:25:25 UTC",
-      "tags": [
-        "27November2026",
-        "ClearFake",
-        "Commandline",
-        "macOS"
-      ],
-      "reference": null,
-      "summary_tr": "ClearFake kampanyalarına altyapı sağlayan ve komut satırı araçlarıyla tetiklenen zararlı bir kök alan adıdır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2055898",
-      "ioc": "aafikarimun.org",
-      "ioc_type": "domain",
-      "malware": "ClearFake",
-      "confidence": 100,
-      "first_seen": "2026-11-27 14:24:11 UTC",
-      "tags": [
-        "27November2026",
-        "ClearFake",
-        "Commandline",
-        "macOS"
-      ],
-      "reference": null,
-      "summary_tr": "ClearFake zararlı kampanyasının operasyonları için kullanılan ana alan adlarından biridir. Kullanıcı güvenliğini doğrudan tehdit eder.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2055897",
-      "ioc": "aafikebonsari.org",
-      "ioc_type": "domain",
-      "malware": "ClearFake",
-      "confidence": 100,
-      "first_seen": "2026-11-27 14:23:54 UTC",
-      "tags": [
-        "27November2026",
-        "ClearFake",
-        "Commandline",
-        "macOS"
-      ],
-      "reference": null,
-      "summary_tr": "ClearFake dağıtım ağının bir parçası olan ve macOS platformlarını hedef alan zararlı web altyapısıdır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2055896",
-      "ioc": "aravzzfo.aafikotorambur.org",
-      "ioc_type": "domain",
-      "malware": "ClearFake",
-      "confidence": 100,
-      "first_seen": "2026-11-27 14:16:07 UTC",
-      "tags": [
-        "ClearFake",
-        "mac-0x68dc",
-        "macOS"
-      ],
-      "reference": null,
-      "summary_tr": "ClearFake kampanyası kapsamında zararlı içerik sunmak için kullanılan alt alan adıdır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2055895",
-      "ioc": "aafikotorambur.org",
-      "ioc_type": "domain",
-      "malware": "ClearFake",
-      "confidence": 100,
-      "first_seen": "2026-11-27 14:13:09 UTC",
-      "tags": [
-        "ClearFake"
-      ],
-      "reference": null,
-      "summary_tr": "ClearFake zararlı yazılım kampanyasıyla bağlantılı aktif bir alan adıdır. Kötü amaçlı yönlendirmeler için kullanılır.",
-      "severity": "high"
-    },
-    {
-      "source": "threatfox",
-      "id": "threatfox-2055893",
-      "ioc": "x.hri88.org",
-      "ioc_type": "domain",
-      "malware": "Vidar",
-      "confidence": 100,
-      "first_seen": "2026-11-27 14:05:34 UTC",
-      "tags": [
-        "Vidar"
-      ],
-      "reference": null,
-      "summary_tr": "Vidar bilgi hırsızı (infostealer) zararlısının veri sızdırmak ve C2 iletişimi kurmak için kullandığı alan adıdır. Hassas verilerin çalınmasına yol açabilir.",
       "severity": "high"
     }
   ]
